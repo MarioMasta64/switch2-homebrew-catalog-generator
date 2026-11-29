@@ -1,8 +1,16 @@
+prodkey="/home/mariomasta64/Desktop/prod.keys"
+nstool="/home/mariomasta64/Desktop/nstool" # https://github.com/jakcron/nstool
+img2raw="/home/mariomasta64/.cargo/bin/img2raw" # https://github.com/tomcrypto/img2raw
+#imagemagick needed
+printf "%b" '\x49\x5A\x41\x52\x54\x31\x0A\x00' > artwork.bin # (last byte will be replaced with entry counts)
+counter=0 # fix off by one error in iz2s-cheese
+
 # declare -A name_replacements
 
 declare -A app_replacements
 declare -A info
 # name_replacements["byizmysh"]='IZMYSH'
+# name_replacements["s8n"]='aveao'
 
 app_replacements["akira-ounce"]='akira'
 app_replacements["ouncedonut"]='ounce-donut'
@@ -51,7 +59,7 @@ info["dekopon"]='Dekopon for Switch 2	Olmectron / Dekopon contributors	Emulators
 info["sw2transfer"]='SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.'
 info["moader"]='Moader	H644b	Tools	Mod manager with console and browser interfaces. Requires a compatible Moader resident backend and matched patched HEN, installed separately. This download installs the console app only; follow the repository installation guide.'
 info["brewstore"]='Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.'
-info["blacklist-tool"]='blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.'
+info["blacklist-tool"]='blacklist-tool	aveao	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.'
 info["switchfin-nx2"]='Switchfin NX2	Lucaspec72 / Switchfin contributors	Media	Native Jellyfin client using the Switch 2 port by Lucaspec72. Requires access to your Jellyfin server. This is the dedicated Switch 2 build.'
 info["nx-torrent-player"]='NX Torrent Player	shodowlo	Media	Native media player for Switch 2 with Stremio-style streaming features. This entry uses the dedicated NX2 binary; an internet connection and upstream setup may be required.'
 info["switch2now"]='Switch2NOW	davidkalil10 / Blade-Punisher	Media	Native GeForce NOW client for Switch 2. Requires a GeForce NOW account, a supported region and an internet connection. Uses the dedicated Switch 2 build.'
@@ -91,9 +99,17 @@ info["dolphin-nx"]='Dolphin-NX (NaGaa95 GameShare)	NaGaa95 / Dolphin contributor
 info["kaireader"]='KaiReader	mizuiroame	Media	Book and comic reader for Switch 2 under kaiHEN: your DRM-free EPUB, PDF, CBZ, CBR, FB2, MOBI and TXT from the SD card, a network folder (SMB, WebDAV, FTP, SFTP) or your book server (Calibre-Web, Kavita, Komga), plus public-domain books from Project Gutenberg and Standard Ebooks. Configuration is stored next to the application.'
 info["local-update-tool"]='Local Update Tool	AlexTech01	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.'
 info["iztwins2"]='IZtwiNS2	IZMYSH	Media	IZtwiNS2 is a standalone Twitch client for Nintendo Switch 2. Browse live channels and categories, watch streams, videos and clips, and read or send Twitch chat from the console.'
-info["cemu-nx"]='Cemu-NX (GameShare)	NaGaa95	Emulators	This fork runs Cemu on the Nintendo Switch and the Nintendo Switch 2 (kaiHEN).'
+info["cheeky-nands"]='Cheeky Nands	aveao	Tools	Switch 2 homebrew to read NAND partitions and dump them to an SD card or over network to a PC.'
+info["sshd-switch2"]='SSHD	shubshub	Tools	An SSH and SFTP server for a Switch 2 running kaiHEN. It lets you copy files to and from the SD card from your PC, and start homebrew from the command line. Login uses SSH keys only; there are no passwords. It listens on port 2222, because the Switch doesnt let homebrew use ports below 1024.'
+info["buttonbreakswitch2"]='Button Break	StrongEnough295	Tools	Button Break is a very simple game made in order to test basic functionality of controllers'
+info["kaivesper"]='KaiVesper	Sank-kab	Tools	KaiVesper is a standalone native Switch 2 homebrew application (1280×720 anti-aliased GUI with D-Pad, Analog Stick, and Touchscreen support) that manages unencrypted Switch 2 (SW2) and Switch 1 (SW1) ExeFS + RomFS profiles directly from the console — with zero-reboot Hot-Swapping, an automatic Console Host scanner, built-in on-console romfs.bin packing, and per-profile Same-Account Save Isolation.'
+info["n-launcher"]='N Launcher	davidkalil10	Tools	Nintendo Switch 2 homebrew for preparing and launching NUP backups directly on the console, without building a separate NRO for each game on a PC. The same browser accepts single-file NUPs and split .nup folders containing'
+info["kailocale"]='KaiLocale	thedavidweng	Tools	KaiLocale is a native system language switcher for Switch 2 consoles running kaiHEN. The project is still experimental. KaiLocale works completely offline, installs no background services, and only updates the confirmed system language without modifying region, account, firmware, or save data.'
+info["wiliwili-plus"]='wiliwili-plus	thedavidweng	Media	A unified enhancement branch based on xfangfang/wiliwili (v1.6.0), maintained by thedavidweng, focusing on enhancing the playback experience on modern consoles and desktops'
+info["nx2-brewrun"]='NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.'
+info["kaicards"]='KaiCards	mizuiroame	Tools	Flashcards for Switch 2 homebrew (kaiHEN): study your Anki decks (.apkg/.colpkg) with Again/Hard/Good/Easy, FSRS-6 or SM-2, furigana, cloze, pictures and sounds. Not affiliated with Anki.'
 
-
+# MAKE SURE ENTRIES ARE SHORT TOO LONG AND IT WILL FAIL TO LOAD KEEP IT TO 2 LINES
 
 execute() {
 echo
@@ -123,6 +139,9 @@ file="launcher.${extension}"
 path="switch/${name,,}"
 versionfile="${path}/${version}.txt"
 destination="${path}/${name,,}.${extension}"
+image="${path}/${name,,}.png"
+converted_image="${path}/${name,,}-96x96.png"
+raw_image="${path}/${name,,}.rgba"
 
 category='MISSING'
 description='MISSING'
@@ -138,8 +157,24 @@ if [[ ! -f "${versionfile}" ]]; then
     echo "" > ${versionfile}
 fi
 if [[ -f "${destination}" ]]; then
+	counter=$((${counter} + 1))
+	counter_hex=$(printf "%x\n" ${counter})
 	bytes=$(wc -c "${destination}" | cut -f1 -d' ')
 	sha256sum=$(sha256sum "${destination}") && sha256sum=${sha256sum%% *}
+	${nstool} --keyset "${prodkey}" --icon "${image}" "${destination}"
+	magick "${image}" -resize 96x96 "${converted_image}"
+	magick "${image}" -resize 96x96! -alpha on -depth 8 "rgba:${raw_image}"
+	name_hex=$(printf '%s' "${name}" | od -An -tx1 | tr -d ' \n')
+	name_raw=$(printf '%s' "${name_hex^^}"; (( $((48-${#name})) > 0 )) && printf '00%.0s' $(seq 1 $((48-${#name}))))
+	name_escaped=$(printf '%s' "${name_raw}" | sed 's/../\\x&/g')
+	printf "%b" "${name_escaped,,}" >> artwork.bin # append name
+	cat "${raw_image}" >> "artwork.bin" # append artwork
+	echo
+	echo ${counter}
+	echo ${counter_hex}
+	echo "${name}"
+	echo "${name_raw^^}"
+	echo
 else
 	echo "a file failed to download ${github} stopping execution"; exit
 fi
@@ -166,6 +201,11 @@ app	${name,,}	${extension}	${version}	${information}
 repository	${repository}
 file	${bytes}	${sha256sum}	${file}
 github	${github}" >> catalog-new.tsv
+printf "
+app	${name,,}	${extension}	${version}	${information}
+repository	${repository}
+file	${bytes}	${sha256sum}	${file}
+github	${github}" >> catalog.tsv
 #echo
 #printf "original version:
 #app	vacootube	iza	1.5.7	VacooTube	IZMYSH	Media	Watch YouTube on Switch 2 with a TV-style interface. Requires VacooTube on a Linux PC and an active IZ2S connection.
@@ -175,10 +215,14 @@ github	${github}" >> catalog-new.tsv
 #"
 
 }
+
 printf "IZSTORE3" > catalog-new.tsv
+printf "IZSTORE2" > catalog.tsv
 while IFS= read -r github; do
     execute
 done < "urls.txt"
+echo
+printf '%s' "${counter_hex}" | xxd -r -p | dd of="artwork.bin" bs=1 seek="7" conv=notrunc # increment counter
 
 printf "
 i dont have a good way to automate iza stuff becauze of the extra izdata so just modify it manually down here"
