@@ -1,6 +1,6 @@
 execute() {
 echo
-if [[ "${github:0:1}" == "!" ]]; then
+if [[ "${github:0:1}" == "!" || "${github:0:1}" == "$" ]]; then
 	github="${github:1}"
 	zipurl="${github%@*}" #before
 	github="${zipurl}"
