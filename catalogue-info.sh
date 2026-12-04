@@ -2,7 +2,7 @@ prodkey="/home/mariomasta64/Desktop/prod.keys"
 nstool="/home/mariomasta64/Desktop/nstool" # https://github.com/jakcron/nstool
 img2raw="/home/mariomasta64/.cargo/bin/img2raw" # https://github.com/tomcrypto/img2raw
 #imagemagick needed
-##########printf "%b" '\x49\x5A\x41\x52\x54\x31\x0A\x00' > ./github/catalog/artwork.bin # (last byte will be replaced with entry counts)
+printf "%b" '\x49\x5A\x41\x52\x54\x31\x0A\x00' > ./github/catalog/artwork.bin # (last byte will be replaced with entry counts)
 counter=0 # fix off by one error in iz2s-cheese
 
 # declare -A name_replacements
@@ -42,6 +42,9 @@ app_replacements["scummvm-s2"]='scummvm'
 app_replacements["sdbench-nx2"]='sdbench'
 app_replacements["izpsx-emulator"]='izpsx'
 app_replacements["izps2-emulator"]='izps2'
+
+version_replacements["yataidon"]='2026.11.21.203445'
+version_replacements["reset-launch-version"]='2026.11.21.212918'
 
 info["vacootube"]='VacooTube	IZMYSH	Media	Watch YouTube on Switch 2 with a TV-style interface. Requires VacooTube on a Linux PC and an active IZ2S connection.'
 info["blitbun"]='BlitBun	IZMYSH	Tools	Stream PC video and audio to Switch 2. Requires BlitBun on a Linux PC and an active IZ2S connection.'
@@ -113,7 +116,7 @@ info["kairadio"]='KaiRadio	mizuiroame	Media	Listen to internet radio and podcast
 info["melonds-nx2"]='melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.'
 info["pkforge-animated"]='PKForge (Animated)	sh00kapic	Tools	Offline Pokemon save editor with animated sprites and portraits. Use exported save copies and keep backups of the originals.'
 info["pkforge"]='PKForge (Switch 2)	sh00kapic / PKForge contributors	Tools	Offline Pokemon save editor for Switch 2. Place exported save copies in /switch/PKForge/saves/ and export edits to /switch/PKForge/exports/. Optional portraits and local Mystery Gift catalogs are configured separately; editing works without them. Keep backups of your original saves.'
-info["ounsu"]='NoelleTGS	Games	Experimental osu! lazer port for Switch 2. Beatmaps and settings are stored in /switch/ounsu/osu/.'
+info["ounsu"]='ounsu!	NoelleTGS	Games	Experimental osu! lazer port for Switch 2. Beatmaps and settings are stored in /switch/ounsu/osu/.'
 info["devilutionx"]='DevilutionX	Cerebral-Context / DevilutionX contributors	Games	Switch 2 port of the DevilutionX engine. Requires kaiHEN and game data from your own Diablo installation. Put DIABDAT.MPQ next to the installed NRO.'
 info["melonds"]='melonDS (ac1dburnz)	ac1dburnz	Emulators	Experimental Nintendo DS emulator with an interpreter core. Includes the ROM database and open-source BIOS replacements. Supply your own games.'
 info["pkforge-animated"]='PKForge (Animated)	sh00kapic	Tools	Offline Pokemon save editor with animated sprites and portraits. Use exported save copies and keep backups of the originals.'
@@ -185,6 +188,7 @@ echo "repobase: ${repobase}"
 dev="${repobase%\/*}" #before
 name="${repobase#*\/}" #after
 test ${app_replacements[${name,,}]+_} && name="${app_replacements[${name,,}]}" # check if a manual override exists
+# test ${version_replacements[${name,,}]+_} && version="${version_replacements[${name,,}]}" # check if a manual override exists
 if [[ "${name,,}" == "pkforge-switch2" ]]; then
 	if [[ "${filename}" == "PKForge-AIO-Animated.nro" ]]; then name="pkforge-animated"; fi
 	if [[ "${filename}" == "PKForge-2D.nro" ]]; then name="pkforge"; fi
@@ -259,8 +263,8 @@ if [[ -f "${destination}" ]]; then
 	name_hex=$(printf '%s' "${name}" | od -An -tx1 | tr -d ' \n')
 	name_raw=$(printf '%s' "${name_hex^^}"; (( $((48-${#name})) > 0 )) && printf '00%.0s' $(seq 1 $((48-${#name}))))
 	name_escaped=$(printf '%s' "${name_raw}" | sed 's/../\\x&/g')
-##########	printf "%b" "${name_escaped,,}" > ./github/catalog/artwork.bin # append name
-##########	cat "${raw_image}" > ./github/catalog/artwork.bin # append artwork
+	printf "%b" "${name_escaped,,}" > ./github/catalog/artwork.bin # append name
+	cat "${raw_image}" > ./github/catalog/artwork.bin # append artwork
 	echo
 	echo ${counter}
 	echo ${counter_hex}
@@ -339,16 +343,27 @@ fi
 printf "IZSTORE4" > ./github/catalog/catalog-v4.tsv
 printf "IZSTORE3" > ./github/catalog/catalog-new.tsv
 printf "IZSTORE2" > ./github/catalog/catalog.tsv
+writeicon=0
 while IFS= read -r github; do
-	if [[ "${github:0:1}" != "#" ]]; then
-		execute
+	if [[ "${github:0:1}" == '%' ]]; then
+		writeicon=1
+	else
+		if [[ "${github:0:1}" != "#" ]]; then
+			execute
+		fi
 	fi
 done < "urls.txt"
+printf "
+" >> ./github/catalog/catalog-v4.tsv
+printf "
+" >> ./github/catalog/catalog-new.tsv
+printf "
+" >> ./github/catalog/catalog.tsv
 echo
-##########printf '%s' "${counter_hex}" | xxd -r -p | dd of="./github/catalog/artwork.bin" bs=1 seek="7" conv=notrunc # increment counter
-##########mv ./github/catalog/artwork.bin artwork.bin.mine
-##########wget "https://github.com/dadadush/switch2-homebrew-catalog/raw/refs/heads/main/catalog/artwork.bin"
-##########mv artwork.bin ./github/catalog/artwork.bin
+printf '%s' "${counter_hex}" | xxd -r -p | dd of="./github/catalog/artwork.bin" bs=1 seek="7" conv=notrunc # increment counter
+mv ./github/catalog/artwork.bin artwork.bin.mine
+wget "https://github.com/dadadush/switch2-homebrew-catalog/raw/refs/heads/main/catalog/artwork.bin"
+mv artwork.bin ./github/catalog/artwork.bin
 push=1
 if [[ ${push} == 1 ]]; then
 	pushd ./github/
