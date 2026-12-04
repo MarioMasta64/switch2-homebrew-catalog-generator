@@ -40,6 +40,8 @@ app_replacements["netsurf-switch2"]='netsurf'
 app_replacements["ounce-nxengine-evo"]='nxengine-evo'
 app_replacements["scummvm-s2"]='scummvm'
 app_replacements["sdbench-nx2"]='sdbench'
+app_replacements["izpsx-emulator"]='izpsx'
+app_replacements["izps2-emulator"]='izps2'
 
 info["vacootube"]='VacooTube	IZMYSH	Media	Watch YouTube on Switch 2 with a TV-style interface. Requires VacooTube on a Linux PC and an active IZ2S connection.'
 info["blitbun"]='BlitBun	IZMYSH	Tools	Stream PC video and audio to Switch 2. Requires BlitBun on a Linux PC and an active IZ2S connection.'
@@ -155,9 +157,23 @@ echo .
 echo .
 echo .
 echo .
+izdataincluded=0
+if [[ "${github:0:1}" == "$" ]]; then
+	izdataincluded=1
+	echo "izdata"
+	echo "${github}"
+	github="${github:1}"
+	izdataurl="${github%@*}" #before
+	echo "izdataurl: ${izdataurl}"
+	izdatapath="${github#*@}" #after
+	echo "izdatapath: ${izdatapath}"
+	izdatagithub="${izdataurl%\/*}/${izdatapath}"
+	github="${izdataurl}"
+	echo "${izdatagithub}"
+fi
 if [[ "${github:0:1}" == "!" ]]; then
-echo "zip"
-echo "${github}"
+	echo "zip"
+	echo "${github}"
 	github="${github:1}"
 	zipurl="${github%@*}" #before
 	echo "zipurl: ${zipurl}"
@@ -197,6 +213,7 @@ file="launcher.${extension}"
 path="switch/${name,,}"
 versionfile="${path}/${version}.${extension}.txt"
 destination="${path}/${name,,}.${extension}"
+if [[ ${izdataincluded} ]]; then izdatadestination="${path}/${name,,}.izdata"; fi
 if [[ "${extension}" == "zip" ]]; then
 echo .
 echo .
@@ -222,6 +239,7 @@ if [[ ! -f "${path}" ]]; then mkdir -p "${path}"; fi
 if [[ ! -f "${versionfile}" ]]; then
     if [[ -f "${destination}" ]]; then rm "${destination}"; fi
     echo wget -q "${github}" -O "${destination}"
+	if [[ ${izdataincluded} ]]; then wget -q "${izdatagithub}" -O "${izdatadestination}"; fi
     wget -q "${github}" -O "${destination}"
     echo "" > ${versionfile}
 fi
@@ -234,6 +252,13 @@ if [[ "${extension}" == "zip" ]]; then
 	destination="${extradestination}"
 fi
 # ZIP SUPPORT
+
+# IZDATA SUPPORT
+if [[ ${izdataincluded} == 1 ]]; then
+	izdatabytes=$(wc -c "${izdatadestination}" | cut -f1 -d' ')
+	izdatasha256sum=$(sha256sum "${izdatadestination}") && izdatasha256sum=${izdatasha256sum%% *}
+fi
+# IZDATA SUPPORT
 
 if [[ -f "${destination}" ]]; then
 	counter=$((${counter} + 1))
@@ -280,7 +305,10 @@ if [[ "${extension}" == "zip" ]]; then
 printf "
 app	${name,,}	nro-zip	${version}	${information}
 repository	${repository}
-file	${bytes}	${sha256sum}	launcher.nro
+file	${bytes}	${sha256sum}	launcher.nro" >> ./github/catalog/catalog-v4.tsv
+if [[ ${izdataincluded} == 1 ]]; then printf "
+file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-v4.tsv; fi
+printf "
 zip	${zipbytes}	${zipsha256sum}	${zippath}
 github	${github}" >> ./github/catalog/catalog-v4.tsv
 fi
@@ -288,17 +316,26 @@ if [[ "${extension}" == "nro" || "${extension}" == "iza" ]]; then
 printf "
 app	${name,,}	${extension}	${version}	${information}
 repository	${repository}
-file	${bytes}	${sha256sum}	${file}
+file	${bytes}	${sha256sum}	${file}" >> ./github/catalog/catalog-v4.tsv
+if [[ ${izdataincluded} == 1 ]]; then printf "
+file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-v4.tsv; fi
+printf "
 github	${github}" >> ./github/catalog/catalog-v4.tsv
 printf "
 app	${name,,}	REPLACE	${version}	${information}
 repository	${repository}
-file	${bytes}	${sha256sum}	${file}
+file	${bytes}	${sha256sum}	${file}" >> ./github/catalog/catalog-new.tsv
+if [[ ${izdataincluded} == 1 ]]; then printf "
+file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-new.tsv; fi
+printf "
 github	${github}" >> ./github/catalog/catalog-new.tsv
 printf "
 app	${name,,}	${extension}	${version}	${information}
 repository	${repository}
-file	${bytes}	${sha256sum}	${file}
+file	${bytes}	${sha256sum}	${file}" >> ./github/catalog/catalog.tsv
+if [[ ${izdataincluded} == 1 ]]; then printf "
+file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog.tsv; fi
+printf "
 github	${github}" >> ./github/catalog/catalog.tsv
 fi
 #echo
