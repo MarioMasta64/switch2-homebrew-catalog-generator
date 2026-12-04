@@ -1,5 +1,10 @@
 execute() {
 echo
+if [[ "${github:0:1}" == "!" ]]; then
+	github="${github:1}"
+	zipurl="${github%@*}" #before
+	github="${zipurl}"
+fi
 echo "github: ${github}"
 repository="${github%\/releases*}" #before
 firefox "${repository}"
@@ -7,5 +12,7 @@ firefox "${repository}"
 }
 
 while IFS= read -r github; do
-    execute
+	if [[ "${github:0:1}" != "#" ]]; then
+		execute
+	fi
 done < "urls.txt"
