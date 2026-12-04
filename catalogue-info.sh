@@ -127,18 +127,6 @@ info["nxengine-evo"]='NXEngine-evo (Switch 2)	ya-v-ia / NXEngine-evo contributor
 info["scummvm"]='ScummVM-S2	Netfreak25	Emulators	Prerelease with the default engine set and Joy-Con 2 mouse support. Supply your own adventure game files.'
 info["sdbench"]='SD Bench	OverkillLabs3	Tools	Measure read and write performance on your Switch 2 microSD card.'
 #
-#
-#
-#
-#
-#
-# NEED TO ADD RULE FOR CHECKING PKForge
-#
-#
-#
-#
-#
-#
 info["punktfunk"]='PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.'
 info["srb2-ounce"]='Sonic Robo Blast 2	misshexa66	Games	3D Sonic fan game for Switch 2. Includes the game data and character models.'
 info["smw"]='Super Mario War	HunterMario	Games	Multiplayer platform battle game. Includes game data, maps and music.'
@@ -213,7 +201,7 @@ file="launcher.${extension}"
 path="switch/${name,,}"
 versionfile="${path}/${version}.${extension}.txt"
 destination="${path}/${name,,}.${extension}"
-if [[ ${izdataincluded} ]]; then izdatadestination="${path}/${name,,}.izdata"; fi
+if [[ "${izdataincluded}" == "1" ]]; then izdatadestination="${path}/${name,,}.izdata"; fi
 if [[ "${extension}" == "zip" ]]; then
 echo .
 echo .
@@ -239,7 +227,7 @@ if [[ ! -f "${path}" ]]; then mkdir -p "${path}"; fi
 if [[ ! -f "${versionfile}" ]]; then
     if [[ -f "${destination}" ]]; then rm "${destination}"; fi
     echo wget -q "${github}" -O "${destination}"
-	if [[ ${izdataincluded} ]]; then wget -q "${izdatagithub}" -O "${izdatadestination}"; fi
+	if [[ "${izdataincluded}" == "1" ]]; then wget -q "${izdatagithub}" -O "${izdatadestination}"; fi
     wget -q "${github}" -O "${destination}"
     echo "" > ${versionfile}
 fi
@@ -254,7 +242,7 @@ fi
 # ZIP SUPPORT
 
 # IZDATA SUPPORT
-if [[ ${izdataincluded} == 1 ]]; then
+if [[ "${izdataincluded}" == "1" ]]; then
 	izdatabytes=$(wc -c "${izdatadestination}" | cut -f1 -d' ')
 	izdatasha256sum=$(sha256sum "${izdatadestination}") && izdatasha256sum=${izdatasha256sum%% *}
 fi
@@ -306,7 +294,7 @@ printf "
 app	${name,,}	nro-zip	${version}	${information}
 repository	${repository}
 file	${bytes}	${sha256sum}	launcher.nro" >> ./github/catalog/catalog-v4.tsv
-if [[ ${izdataincluded} == 1 ]]; then printf "
+if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-v4.tsv; fi
 printf "
 zip	${zipbytes}	${zipsha256sum}	${zippath}
@@ -317,7 +305,7 @@ printf "
 app	${name,,}	${extension}	${version}	${information}
 repository	${repository}
 file	${bytes}	${sha256sum}	${file}" >> ./github/catalog/catalog-v4.tsv
-if [[ ${izdataincluded} == 1 ]]; then printf "
+if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-v4.tsv; fi
 printf "
 github	${github}" >> ./github/catalog/catalog-v4.tsv
@@ -325,7 +313,7 @@ printf "
 app	${name,,}	REPLACE	${version}	${information}
 repository	${repository}
 file	${bytes}	${sha256sum}	${file}" >> ./github/catalog/catalog-new.tsv
-if [[ ${izdataincluded} == 1 ]]; then printf "
+if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-new.tsv; fi
 printf "
 github	${github}" >> ./github/catalog/catalog-new.tsv
@@ -333,7 +321,7 @@ printf "
 app	${name,,}	${extension}	${version}	${information}
 repository	${repository}
 file	${bytes}	${sha256sum}	${file}" >> ./github/catalog/catalog.tsv
-if [[ ${izdataincluded} == 1 ]]; then printf "
+if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog.tsv; fi
 printf "
 github	${github}" >> ./github/catalog/catalog.tsv
