@@ -13,7 +13,8 @@ declare -A info
 # name_replacements["s8n"]='aveao'
 
 app_replacements["previous-name"]='new-name' # how to use
-app_replacements["nx2-brewrun"]='nup-library'
+app_replacements["nx2-brewrun"]='nx2-brerun'
+app_replacements["nx2-brerun"]='nup-library'
 app_replacements["dolphin-nx"]='dolphin'
 app_replacements["vita3k-nx"]='vita3k-nx2'
 app_replacements["switch2-gamevault"]='game-vault'
@@ -40,8 +41,17 @@ app_replacements["netsurf-switch2"]='netsurf'
 app_replacements["ounce-nxengine-evo"]='nxengine-evo'
 app_replacements["scummvm-s2"]='scummvm'
 app_replacements["sdbench-nx2"]='sdbench'
+app_replacements["hozon-switch2"]='hozon'
+#
+#
+#
+#
+#
 app_replacements["izpsx-emulator"]='izpsx'
 app_replacements["izps2-emulator"]='izps2'
+app_replacements["beatsaber-nsw"]='beatsaber'
+app_replacements["miiports2"]='miiport'
+app_replacements["ouncecake-kaihen-full"]='ouncecake'
 
 version_replacements["yataidon"]='2026.11.21.203445'
 version_replacements["reset-launch-version"]='2026.11.21.212918'
@@ -129,10 +139,30 @@ info["netsurf"]='NetSurf	davidkalil10 / NetSurf contributors	Tools	NetSurf web b
 info["nxengine-evo"]='NXEngine-evo (Switch 2)	ya-v-ia / NXEngine-evo contributors	Games	Switch 2 port of the open-source NXEngine-evo engine for Cave Story. This entry uses the Ounce build. Follow the repository for game resources and controls; user data is stored relative to the NRO location.'
 info["scummvm"]='ScummVM-S2	Netfreak25	Emulators	Prerelease with the default engine set and Joy-Con 2 mouse support. Supply your own adventure game files.'
 info["sdbench"]='SD Bench	OverkillLabs3	Tools	Measure read and write performance on your Switch 2 microSD card.'
-#
 info["punktfunk"]='PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.'
 info["srb2-ounce"]='Sonic Robo Blast 2	misshexa66	Games	3D Sonic fan game for Switch 2. Includes the game data and character models.'
 info["smw"]='Super Mario War	HunterMario	Games	Multiplayer platform battle game. Includes game data, maps and music.'
+#
+#
+#
+#
+#
+info["beatsaber"]='Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether).'
+info["local-update-tool"]='Local Update Tool	AlexTech01	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.'
+info["seedswap"]='SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu.'
+info["ns2-fwftp"]="NS2 Firmware FTP	Onijuiku_	Tools	A kaiHEN homebrew app (NRO) that serves your Switch 2's installed system firmware (every system program and system data title) over read-only FTP on port 1337, so you can copy it to a PC. Nothing is written to the SD card except sdmc:/switch/ns2-fwftp/log.txt."
+info["miiport"]='MiiPort	 Arian Kordi	Tools	A Nintendo Switch homebrew for importing and exporting Miis. Supports Miis placed in sd:/MiiPort/Miis/ in the following formats: jpeg (requires mii qr key), charinfo (can be .bin), nfif (can be .dat), coredata, or storedata, see repo for more info.'
+info["ouncecake"]='OunceCake-KaiHen	 Yetoo123	Tools	OunceCake kaiHEN fork: dump base / updates / DLC / DLC-updates of installed titles. This fork adds an experimental kaiHEN NRO (kaihen/). Use it cautiously and at your own risk. See repo for more info.'
+info["hozon"]='Hozon - Switch 2 Save Sync	 TheOcarinaGuy	Tools	Hozon keeps a folder of save data in sync between a jailbroken Switch 2 and a PC. The console mounts its saves the way JKSV does and talks HTTP to a small server on the PC; that server exposes the folder you pick, so whatever you already use to move files between your machines.'
+info["kaibench"]='KaiBench	 thedavidweng	Tools	KaiBench is a performance benchmark and hardware diagnostics NRO for Nintendo Switch 2 consoles. It measures CPU, memory, and Vulkan (OunceVK) GPU subsystems with a Horizon-styled interface, and persists every run as an atomic JSON v1 report for local history and A/B comparison.'
+info["kaiphotos"]="KaiPhotos	 mizuiroame	Media	Photo viewer for Switch 2 under kaiHEN: photos from the SD card, the console's captures and a network folder (SMB, WebDAV, Nextcloud), by date, album and folder. Read only. Configuration is stored next to the application."
+info["kaicanvas"]='KaiCanvas	 mizuiroame	Tools	Notes and drawing for Switch 2 under kaiHEN: notebooks with brushes, layers, text, shapes, symmetry and pixel art, by finger, sticks or a Joy-Con 2 as a mouse. Exports PNG and PDF. Configuration is stored next to the application.'
+info["kaijam"]='KaiJam	 mizuiroame	Media	Metronome, practice tools and reference tones for musicians on Switch 2 under kaiHEN, with a speed trainer, polyrhythms and saved setups. The microphone tuner is a work in progress. Configuration is stored next to the application.'
+info["kaijisho"]='KaiJisho	 mizuiroame	Tools	Offline Japanese dictionary for Switch 2 under kaiHEN: JMdict, kanji by handwriting, JLPT levels and example sentences. The dictionary (26 MB) downloads from the app on first launch; configuration and data are stored next to the application.'
+info["firefox-ounce"]="Firefox	 shodowlo	Tools	The Firefox web browser as a homebrew app for the Nintendo Switch 2. The Linux kernel runs as a library (LKL), and on it runs Debian's arm64 Firefox ESR, drawing with the console's GPU. This is experimental software."
+info["hpak"]="hpak	 Souldbminer	Tools	A Horizon OS package manager with a clean console-first interface. Mouse mode, touch and various other functions are supported. The ability to use different repos for packages. Packages can depend upon others, even from different repos. View data and gameplay of apps and games."
+
+# Make Sure Entries Are 3 Or Less Rows Where Possible
 
 
 
@@ -263,8 +293,8 @@ if [[ -f "${destination}" ]]; then
 	name_hex=$(printf '%s' "${name}" | od -An -tx1 | tr -d ' \n')
 	name_raw=$(printf '%s' "${name_hex^^}"; (( $((48-${#name})) > 0 )) && printf '00%.0s' $(seq 1 $((48-${#name}))))
 	name_escaped=$(printf '%s' "${name_raw}" | sed 's/../\\x&/g')
-	printf "%b" "${name_escaped,,}" > ./github/catalog/artwork.bin # append name
-	cat "${raw_image}" > ./github/catalog/artwork.bin # append artwork
+	printf "%b" "${name_escaped,,}" >> ./github/catalog/artwork.bin # append name
+	cat "${raw_image}" >> ./github/catalog/artwork.bin # append artwork
 	echo
 	echo ${counter}
 	echo ${counter_hex}
@@ -354,11 +384,11 @@ while IFS= read -r github; do
 	fi
 done < "urls.txt"
 printf "
-" >> ./github/catalog/catalog-v4.tsv
+" >> ./github/catalog/catalog-v4.tsv # will fail without ending newline
 printf "
-" >> ./github/catalog/catalog-new.tsv
+" >> ./github/catalog/catalog-new.tsv # will fail without ending newline
 printf "
-" >> ./github/catalog/catalog.tsv
+" >> ./github/catalog/catalog.tsv # will fail without ending newline
 echo
 printf '%s' "${counter_hex}" | xxd -r -p | dd of="./github/catalog/artwork.bin" bs=1 seek="7" conv=notrunc # increment counter
 mv ./github/catalog/artwork.bin artwork.bin.mine
@@ -378,6 +408,8 @@ fi
 
 printf "
 i dont have a good way to automate izdata/iza icon stuff yet"
+
+# add a way to automatically update the entry order by search replacing a line via its name so basically it would go through the servers file first, locate all the github lines, and then add to the file my list *only* if it doesnt exist after the fact
 
 
 
