@@ -178,6 +178,7 @@ info["game-key-card-placeholder-installer"]="Game-Key Card Placeholder Installer
 info["local-update-tool-gkc"]='Local Update Tool (GKC Support Fork)	 Kupie	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.'
 info["civ-autoloader"]='Civ-Autoloader	 SeanHeuc	Tools	Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN.'
 info["kaivesper"]='KaiVesper	 Sank-kab	Tools	Native Switch 2 hbmenu app (kaivesper.nro) for patched kaiHEN - zero-reboot Hot-Swap, Console Host scanner, Save Isolation & Switch 1/2 ExeFS/RomFS.'
+info["sw2tide"]='SW2Tide	 Rodpad	Media	A native unofficial TIDAL music player for Nintendo Switch 2 homebrew. No browser and no Widevine. Sign in with a QR code and stream lossless FLAC with your Tidal account.'
 
 # Make Sure Entries Are 3 Or Less Rows Where Possible
 
@@ -236,6 +237,9 @@ repobase="${repository//https:\/\/github.com\//}"
 echo "repobase: ${repobase}"
 dev="${repobase%\/*}" #before
 name="${repobase#*\/}" #after
+originaldev="${dev}"
+originalname="${name}"
+originalversion="${version}"
 test ${app_replacements[${name,,}]+_} && name="${app_replacements[${name,,}]}" # check if a manual override exists
 # test ${version_replacements[${name,,}]+_} && version="${version_replacements[${name,,}]}" # check if a manual override exists
 if [[ "${name,,}" == "pkforge-switch2" ]]; then
@@ -387,7 +391,7 @@ printf "
 github	${github}" >> ./github/catalog/catalog.tsv
 fi
 
-echo python3 check-updates.py "https://api.github.com/repos/${dev}/${name}/releases/latest" "${version}" "${path}"\; sleep 5 >> check-updates.sh
+echo echo "https://api.github.com/repos/${originaldev}/${originalname}/releases/latest" "${originalversion}" "${path}"\; python3 check-updates.py "https://api.github.com/repos/${originaldev}/${originalname}/releases/latest" "${originalversion}" "${path}"\; sleep 5 >> check-updates.sh
 # python3 check-updates.py "https://api.github.com/repos/${dev}/${name}/releases/latest" "${version}" "${path}"
 
 #echo
