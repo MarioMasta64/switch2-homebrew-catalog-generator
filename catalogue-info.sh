@@ -42,6 +42,9 @@ app_replacements["ounce-nxengine-evo"]='nxengine-evo'
 app_replacements["scummvm-s2"]='scummvm'
 app_replacements["sdbench-nx2"]='sdbench'
 app_replacements["hozon-switch2"]='hozon'
+app_replacements["kodi-ns2"]='kodi'
+app_replacements["retroarch-s2"]='retroarch'
+app_replacements["kaicheat"]='kaicheat-manager'
 #
 #
 #
@@ -144,7 +147,7 @@ info["srb2-ounce"]='Sonic Robo Blast 2	misshexa66	Games	3D Sonic fan game for Sw
 info["smw"]='Super Mario War	HunterMario	Games	Multiplayer platform battle game. Includes game data, maps and music.'
 #
 #
-#
+# ADD AFTER HERE
 #
 #
 info["beatsaber"]='Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether).'
@@ -161,6 +164,20 @@ info["kaijam"]='KaiJam	 mizuiroame	Media	Metronome, practice tools and reference
 info["kaijisho"]='KaiJisho	 mizuiroame	Tools	Offline Japanese dictionary for Switch 2 under kaiHEN: JMdict, kanji by handwriting, JLPT levels and example sentences. The dictionary (26 MB) downloads from the app on first launch; configuration and data are stored next to the application.'
 info["firefox-ounce"]="Firefox	 shodowlo	Tools	The Firefox web browser as a homebrew app for the Nintendo Switch 2. The Linux kernel runs as a library (LKL), and on it runs Debian's arm64 Firefox ESR, drawing with the console's GPU. This is experimental software."
 info["hpak"]="hpak	 Souldbminer	Tools	A Horizon OS package manager with a clean console-first interface. Mouse mode, touch and various other functions are supported. The ability to use different repos for packages. Packages can depend upon others, even from different repos. View data and gameplay of apps and games."
+info["kodi"]='Kodi	 ignotusbucius	Media	Kodi 21.3 "Omega" as a native Switch 2 homebrew app, launched from hbmenu under kaiHEN. Hardware video decoding, 4K HDR10 and AV1, USB drives with hot-plug, Python add-ons and skins, docked and handheld. Note: Install is slow due to large amount of files.'
+info["retroarch"]='RetroArch	 NerdsMcGee	Emulators	RetroArch port for Nintendo Switch 2 (libounce). Note: Install is slow due to large amount of files.'
+info["seedsow-save-updater"]="Seedsow Save Injector	 Shinygati	Tools	A Switch 2 homebrew (NRO) that installs and updates the Seedsow Lullaby exploit save for the Artemis launcher. It writes the launcher files directly into an existing game save and pulls the latest Lua modules over the internet, so there's no copying files by hand."
+info["ounce-avatar-tool"]='Ounce Avatar Tool	 0400c3f00006e000	Tools	Simple tool to change the avatar of a profile on your Switch 2 to a JPG from your SD card. Place a 256x256 JPG in sdmc:/avatars. Launch the tool, select your image and then the profile you would like to apply the image to.'
+info["ns2xusbdirect"]='NS2xUSBDirect	 blueshockz47	Tools	Copy files between your computer and your Nintendo Switch 2 microSD Express card over USB. NS2xUSBDirect runs in kaiHEN and exposes the SD card as an SD-only MTP portable device. No Wi-Fi, FTP, or companion PC app is needed.'
+info["milkytrackernx2"]='MilkyTrackerNX2	 Lucaspec72	Tools	Unofficial Nintendo Switch 2 port of MilkyTrackerNX, the Switch port of MilkyTracker. Ported by Lucaspec72 on top of the original MilkyTracker by Peter "pailes" Barth and the MilkyTracker contributors, and the original Switch port by p-sam (retronx-team/MilkyTrackerNX).'
+info["kirikiroid2-nx2"]='Kirikiroid2-NX	 pdapandapda	Media	Kirikiroid2 for Nintendo Switch - the first port of Kirikiroid2 (KiriKiri2/krkr visual novel player) to Switch homebrew.'
+info["kaicheat-manager"]='KaiCheat	 pdapandapda	Tools	Atmosphère-format cheats for Switch 1 games on a Switch 2 running kaiHEN, with an in-game menu to turn them on and off, and button-combo hotkeys. KaiCheat Manager, an hbmenu app, installs KaiCheat and cheat files for your games and downloads cheats for them.'
+info["kaihen-updater"]='KaiHEN Updater	 Malev0	Tools	Updates or reloads kaiHEN on Switch 2 without restarting the console. Requires Kaihen with hot reload support [Supported since ~the start of december 2026].'
+info["jinki-save-updater"]="Jinki Save Injector	 Shinygati/MarioMasta64	Tools	A Switch 2 homebrew (NRO) that installs and updates the Jinki Resurrection exploit save for the Artemis launcher. It writes the launcher files directly into an existing game save and pulls the latest Lua modules over the internet, so there's no copying files by hand."
+info["game-key-card-placeholder-installer"]="Game-Key Card Placeholder Installer	 Kupie	Tools	Registers an inserted game-key card's real Application key as a HOME menu placeholder so a cart-aware Local Update Tool can receive its update. The blank icon is expected; no base-game content is installed. Tested with Pokopia."
+info["local-update-tool-gkc"]='Local Update Tool (GKC Support Fork)	 Kupie	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.'
+info["civ-autoloader"]='Civ-Autoloader	 SeanHeuc	Tools	Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN.'
+info["kaivesper"]='KaiVesper	 Sank-kab	Tools	Native Switch 2 hbmenu app (kaivesper.nro) for patched kaiHEN - zero-reboot Hot-Swap, Console Host scanner, Save Isolation & Switch 1/2 ExeFS/RomFS.'
 
 # Make Sure Entries Are 3 Or Less Rows Where Possible
 
@@ -210,6 +227,8 @@ end="${github//${repository}\/releases\/download\//}"
 echo "end: ${end}"
 version="${end%\/*}" #before
 version="${version//v/}"
+if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
+forceupdate=0; if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 filename="${end#*\/}" #after
 echo "filename: ${filename}"
 echo "version: ${version}"
@@ -227,6 +246,10 @@ if [[ "${name,,}" == "ppsspp-nx2" ]]; then
 	if [[ "${dev}" == "davidkalil10" ]]; then name="ppsspp-davidkalil"; fi
 	if [[ "${dev}" == "XITRIX" ]]; then name="ppsspp-xitrix"; fi
 fi
+if [[ "${name,,}" == "local-update-tool" ]]; then
+	if [[ "${dev}" == "AlexTech01" ]]; then name="local-update-tool"; fi
+	if [[ "${dev}" == "Kupie" ]]; then name="local-update-tool-gkc"; fi
+fi
 echo "dev: ${dev}"
 echo "name: ${name}"
 
@@ -234,6 +257,9 @@ extension="${filename: -3}"
 file="launcher.${extension}"
 path="switch/${name,,}"
 versionfile="${path}/${version}.${extension}.txt"
+
+if [[ "${forceupdate}" == "1" ]]; then if [[ -f "${versionfile}" ]]; then rm "${versionfile}"; fi; fi # always keep anything containing "latest" in the branch uptodate
+
 destination="${path}/${name,,}.${extension}"
 if [[ "${izdataincluded}" == "1" ]]; then izdatadestination="${path}/${name,,}.izdata"; fi
 if [[ "${extension}" == "zip" ]]; then
@@ -360,6 +386,10 @@ file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalo
 printf "
 github	${github}" >> ./github/catalog/catalog.tsv
 fi
+
+echo python3 check-updates.py "https://api.github.com/repos/${dev}/${name}/releases/latest" "${version}" "${path}"
+python3 check-updates.py "https://api.github.com/repos/${dev}/${name}/releases/latest" "${version}" "${path}"
+
 #echo
 #printf "original version:
 #app	vacootube	iza	1.5.7	VacooTube	IZMYSH	Media	Watch YouTube on Switch 2 with a TV-style interface. Requires VacooTube on a Linux PC and an active IZ2S connection.
@@ -369,6 +399,20 @@ fi
 #"
 
 }
+
+
+
+if [[ ! -f ./github/README.md ]]; then
+	git clone https://github.com/MarioMasta64/switch2-homebrew-catalog.git ./github/
+	pushd github
+	git remote add upstream https://github.com/dadadush/switch2-homebrew-catalog.git
+	git remote -v
+	popd
+fi
+
+
+
+rm outdated.txt
 
 printf "IZSTORE4" > ./github/catalog/catalog-v4.tsv
 printf "IZSTORE3" > ./github/catalog/catalog-new.tsv
@@ -394,9 +438,20 @@ printf '%s' "${counter_hex}" | xxd -r -p | dd of="./github/catalog/artwork.bin" 
 mv ./github/catalog/artwork.bin artwork.bin.mine
 wget "https://github.com/dadadush/switch2-homebrew-catalog/raw/refs/heads/main/catalog/artwork.bin"
 mv artwork.bin ./github/catalog/artwork.bin
+rm -rf ./github/.github/
+rm -rf ./github/scripts/
+rm -rf ./github/tests/
+cp README-keep-here.md ./github/README.md
 push=1
 if [[ ${push} == 1 ]]; then
 	pushd ./github/
+	# merge original section
+	git stash
+	git fetch --all
+	git checkout main
+	git pull --ff-only upstream main # dont messup my own work
+	git stash pop
+	# end merge original section
 	git remote set-url origin git@github.com:MarioMasta64/switch2-homebrew-catalog.git
 	git config --global user.email "loveme0198@gmail.com"
 	git config --global user.name "Isaiah Love"
@@ -411,6 +466,6 @@ i dont have a good way to automate izdata/iza icon stuff yet"
 
 # add a way to automatically update the entry order by search replacing a line via its name so basically it would go through the servers file first, locate all the github lines, and then add to the file my list *only* if it doesnt exist after the fact
 
-
-
 rm catalog-v4.tsv; wget "https://raw.githubusercontent.com/dadadush/switch2-homebrew-catalog/refs/heads/main/catalog/catalog-v4.tsv"
+
+kate outdated.txt
