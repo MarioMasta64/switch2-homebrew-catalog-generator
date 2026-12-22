@@ -387,8 +387,8 @@ printf "
 github	${github}" >> ./github/catalog/catalog.tsv
 fi
 
-echo python3 check-updates.py "https://api.github.com/repos/${dev}/${name}/releases/latest" "${version}" "${path}"
-python3 check-updates.py "https://api.github.com/repos/${dev}/${name}/releases/latest" "${version}" "${path}"
+echo python3 check-updates.py "https://api.github.com/repos/${dev}/${name}/releases/latest" "${version}" "${path}"\; sleep 5 >> check-updates.sh
+# python3 check-updates.py "https://api.github.com/repos/${dev}/${name}/releases/latest" "${version}" "${path}"
 
 #echo
 #printf "original version:
@@ -417,6 +417,7 @@ rm outdated.txt
 printf "IZSTORE4" > ./github/catalog/catalog-v4.tsv
 printf "IZSTORE3" > ./github/catalog/catalog-new.tsv
 printf "IZSTORE2" > ./github/catalog/catalog.tsv
+printf "" > check-updates.sh
 writeicon=0
 while IFS= read -r github; do
 	if [[ "${github:0:1}" == '%' ]]; then
@@ -467,5 +468,3 @@ i dont have a good way to automate izdata/iza icon stuff yet"
 # add a way to automatically update the entry order by search replacing a line via its name so basically it would go through the servers file first, locate all the github lines, and then add to the file my list *only* if it doesnt exist after the fact
 
 rm catalog-v4.tsv; wget "https://raw.githubusercontent.com/dadadush/switch2-homebrew-catalog/refs/heads/main/catalog/catalog-v4.tsv"
-
-kate outdated.txt
