@@ -13,7 +13,7 @@ https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.2/Vita3K-NX2.nro
 https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 !https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip@switch/YataiDON/YataiDON.nro
 https://github.com/s8n/blacklist-tool/releases/download/v1.1.0/blacklist-tool-switch2.nro
-https://github.com/davidkalil10/n-launcher/releases/download/v0.0.45/n-launcher.nro
+https://github.com/davidkalil10/n-launcher/releases/download/v0.0.49/n-launcher.nro
 https://github.com/flex36ty/switch2-gamevault/releases/download/v0.4.5/game-vault-v045.nro
 https://github.com/s8n/cheeky-nands/releases/download/v0.2/cheeky-nands-switch2.nro
 https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro
@@ -24,7 +24,7 @@ https://github.com/TheAJLive/Cemu-NX2/releases/download/v1.4.1/cemu-switch2.nro
 https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
 !https://github.com/cainan-c/reset-launch-version/releases/download/latest/dist.zip@switch/reset-launch-version.nro
 https://github.com/Rodpad/SW2NES/releases/download/v2.18.2/sw2nes.nro
-https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.9/akira.nro
+https://github.com/chiaki-ng/akira-ounce/releases/download/v1.1.0/akira.nro
 https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
 https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
 https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
@@ -42,7 +42,7 @@ https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
 https://github.com/sh00kapic/nhse/releases/download/v4.2.0/nhse.nro
 https://github.com/shubshub/sshd-switch2/releases/download/v1.0.0/sshd.nro
 https://github.com/wowilookgood/NXGallery/releases/download/2.0.0-switch2-1/NXGallery-hen.nro
-https://github.com/nyathea/OunceCord/releases/download/v0.2.1-beta/OunceCord.nro
+https://github.com/nyathea/OunceCord/releases/download/v0.3-beta/OunceCord.nro
 https://github.com/souldbminerr/90DNS-Tester/releases/download/1.0.5-Ounce/Switch_90DNS_tester.nro
 https://github.com/davidkalil10/green-nx_switch-2/releases/download/v1.0.31pre1-switch2/green-nx-switch2.nro
 https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
@@ -52,7 +52,7 @@ https://github.com/wowilookgood/PKSM/releases/download/10.4.0-switch2-1/PKSM-hen
 https://github.com/coldbreathAI/Switch2Homebrew-Store/releases/download/v0.5.2/Switch2Homebrew-Store-v0.5.2.nro
 https://github.com/davidkalil10/Switch2NOW/releases/download/v1.3.0/SwitchNOW-switch2.nro
 https://github.com/Lucaspec72/switchfin/releases/download/1.0.3/SwitchfinNX2.nro
-https://github.com/githubuser77777/abreloaded_nx2/releases/download/1.0.2/abreloaded_nx.nro
+https://github.com/githubuser77777/abreloaded_nx2/releases/download/1.0.0-v4.8/abreloaded_nx.nro
 https://github.com/souldbminerr/bad-apple-switch/releases/download/bad_apple_ounce/bad-apple-switch.nro
 https://github.com/Cerebral-Context/DevilutionX/releases/download/Switch-2-port/devilutionx.nro
 https://github.com/souldbminerr/OpenRCT2-Switch/releases/download/v1.0-ounce/openrct2.nro
@@ -67,7 +67,7 @@ https://github.com/davidkalil10/switch2iptv/releases/download/v1.0.8/IptvPlayerS
 https://github.com/thedavidweng/wiliwili-plus/releases/download/v1.6.3/wiliwili-plus.nro
 https://github.com/kurumuz/chocolate-doom-nx/releases/download/20261114/doom.nro
 https://github.com/souldbminerr/switch_internal_speakers_nro/releases/download/v1.0.0-ounce/switch_internal_speakers_nro.nro
-!https://github.com/NoelleTGS/ounsu/releases/download/2026.1117.0/ounsu-2026.1117.0.zip@switch/ounsu/ounsu.nro
+!https://github.com/NoelleTGS/ounsu/releases/download/2026.1225.0/ounsu-2026.1225.0.zip@switch/ounsu/ounsu.nro
 https://github.com/d0vere/punktfunk-client-switch2/releases/download/v0.1.0/punktfunk-switch2.nro
 !https://github.com/misshexa66/SRB2-Ounce/releases/download/v2.2.15/SRB2-v2215-Ounce.zip@switch/srb2-ounce/srb2-ounce.nro
 !https://github.com/ac1dburnz/melonDS-switch2/releases/download/v0.8.3-s2-test.1/melonds-switch2-experimental.zip@switch/melonds/melonds-switch2.nro
@@ -83,10 +83,10 @@ https://github.com/ya-v-ia/ounce-nxengine-evo/releases/download/v2.6.5-oz/Ounce-
 !https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip@switch/sdbench.nro
 #
 % MY ADDITIONS %
-!https://github.com/NaGaa95/sphaira/releases/download/1.1.5/sphaira.zip@nx2/switch/sphaira/sphaira.nro
+!https://github.com/NaGaa95/sphaira/releases/download/1.1.6/sphaira.zip@nx2/switch/sphaira/sphaira.nro
 https://github.com/RobinVRL/Beatsaber-NSW/releases/download/v1408-0.2.0/BeatSaber1408NS2.nro
 https://github.com/AlexTech01/local-update-tool/releases/download/1.1.0/local-update-tool.nro
-https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.12.0/seedswap.nro
+https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.13.0/seedswap.nro
 https://github.com/onijuiku-rgb/NS2-FWFTP/releases/download/v1.2.0/ns2-fwftp.nro
 https://github.com/ariankordi/MiiPortS2/releases/download/0.2.0/MiiPort-Switch2.nro
 https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full/releases/download/v0.2.17/ouncecake-card.nro
@@ -101,62 +101,59 @@ https://github.com/ouncebrew/hpak/releases/download/1.0.0/hpak.nro
 !https://github.com/ignotusbucius/kodi-ns2/releases/download/v0.3.0-rev39e/kodi-ns2-rev39e.zip@switch/kodi.nro
 !https://github.com/NerdsMcGee/retroarch-s2/releases/download/switch2-v0.5.4/retroarch-switch2-v0.5.4.zip@switch/retroarch/retroarch_switch.nro
 https://github.com/Shinygati/Seedsow-Save-Updater/releases/download/v1.0.0/seedsow-save-updater.nro
-https://github.com/0400c3f00006e000/ounce-avatar-tool/releases/download/release/ounce-avatar-tool.nro
-!https://github.com/blueshockz47/NS2xUSBDirect/releases/download/v0.6.1-RC1/NS2xUSBDirect-v0.6.1-RC1.zip@switch/NS2xUSBDirect/NS2xUSBDirect.nro
+https://github.com/0400c3f00006e000/ounce-avatar-tool/releases/download/v1.1.0/ounce-avatar-tool.nro
 https://github.com/Lucaspec72/MilkyTrackerNX2/releases/download/1.0.0/MilkyTrackerNX2.nro
 https://github.com/pdapandapda/Kirikiroid2-NX2/releases/download/1.0.3/kirikiroid2-nx2.nro
 https://github.com/Bryce4643/KaiCheat/releases/download/v0.6.1/kaicheat-manager.nro
 https://github.com/ouncebrew/kaihen-updater/releases/download/1.0.0/kaihen-updater.nro
 https://github.com/MarioMasta64/Jinki-Save-Updater/releases/download/v1.0.0/jinki-save-injector.nro
-https://github.com/Kupie/game-key-card-placeholder-installer/releases/download/0.1a/game-key-card-placeholder-installer.nro
-https://github.com/Kupie/local-update-tool/releases/download/1.1.1/local-update-tool.nro
+https://github.com/Kupie/game-key-card-placeholder-installer/releases/download/0.2a/game-key-card-placeholder-installer.nro
+https://github.com/Kupie/local-update-tool/releases/download/1.2.1/local-update-tool.nro
 https://github.com/SeanHeuc/Civ-Autoloader/releases/download/v1.7.0-beta/Civ-Autoloader-S2.nro
 https://github.com/Sank-kab/KaiVesper/releases/download/v0.7.2-beta/kaivesper.nro
+https://github.com/Rodpad/SW2Tide/releases/download/v0.92/sw2tide.nro
+https://github.com/mow20/pokopia-save-editor/releases/download/v0.9.0/PokoEdit.nro
+https://github.com/Herbrax/Chiral-FTP/releases/download/v1.3/chiral-ftp-switch2.nro
+https://github.com/SeanHeuc/ns2-lang-tool/releases/download/v1.1/ns2-lang-tool-1.1.nro
+!https://github.com/Olmectron/nx2-flow/releases/download/v0.8.2/nx2-flow-0.8.2.zip@switch/nx2-flow/nx2-flow.nro
+#!https://github.com/EreCore/NX2PC/releases/download/v0.5.5/NX2PC-0.5.5.zip@switch/NX2PC/NX2PC.nro
+https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.3/hen-switcher.nro
 #
-# https://github.com/blueshockz47/NS2xN64-Enhanced
 # https://github.com/Sank-kab/Kai-MTP
-# https://github.com/mow20/pokopia-save-editor
 # https://github.com/EreCore/NX2Linux
 # https://github.com/jasdhfafdsf-web/KaiMods
-# https://github.com/blueshockz47/NS2xSNES9x
 # https://github.com/v0lumehi/kanso
 # add the other toronja stuff
 # https://github.com/slobodan-rs/zeton
 # https://github.com/nealcobu-1989/oUnZeDoom
 # https://github.com/mrissaoussama/SaveTinker
-#
-#
-#
+# https://github.com/Herbrax/Seed7
+# https://github.com/skyerday/kaiDockPerf
+# https://github.com/bokalmaga/kaiDockPerf
+# https://github.com/flex36ty/S2-Loader
+# https://github.com/teclilla18/sonic-riders-recomp
+# https://github.com/Sank-kab/KaiClear
+# https://github.com/Pyro1992/nfsmw-Switch2
+# https://github.com/RAM-1EL/murasama
+# https://github.com/Nm12-GH/SimpleFTP-Ounce
+# https://github.com/345688646789-ui/project-spider-nx2
+# https://github.com/WolfThatMoos/kaiibo
+# https://github.com/Tenno6/dusklight-ounce
+# https://github.com/Pyro1992/Dusklight-NX2
+# https://github.com/brendongl/blur-nx
+# https://github.com/Pyro1992/nx2-amiibo
+# https://github.com/brendongl/mw2sw2
+# https://github.com/THZoria/SwitchWakerHD
+# https://github.com/6rimson/KaiKart
+# https://github.com/TheAJLive/Funkin-NX2
+# https://github.com/Sergaliciousnes/xStarbound-Switch2
+# https://github.com/BelmontSlayer/Magi-Nation-NX
+# https://github.com/amariscalc/HomeNX2
+# https://github.com/Hostility554/FEAR2-Recomp
+# https://github.com/OverkillLabs3/driveclub-recomp-NX2
+# https://github.com/mariokristmas/mk8dx-rop
 # 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-#
-# 
-# 
-# 
-# 
+# edit version code to make it so other things showup as the right version too
 # 
 # 
 # 
@@ -192,6 +189,26 @@ https://github.com/Sank-kab/KaiVesper/releases/download/v0.7.2-beta/kaivesper.nr
 # 
 # 
 # 
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+% needs https://github.com/byizmysh/iz2s-cheese/issues/27 fixed first %
+#
+#!https://github.com/blueshockz47/NS2xPCSX-Enhanced/releases/download/v1.0.0-Stable/NS2xPCSX-v1.0.0-Stable.zip@switch/NS2xPCSX/NS2xPCSX.nro
+#!https://github.com/blueshockz47/NS2xUSBDirect/releases/download/v0.6.1-RC1/NS2xUSBDirect-v0.6.1-RC1.zip@switch/NS2xUSBDirect/NS2xUSBDirect.nro
+#!https://github.com/blueshockz47/NS2xSNES9x/releases/download/v1.3.0/NS2xSNES9x-v1.3.0.zip@switch/NS2xSNES9x/NS2xSNES9x.nro
+#!https://github.com/blueshockz47/NS2xN64-Enhanced/releases/download/v1.0.0-Stable/NS2xN64-v1.0.0-Stable-Install.zip@switch/NS2xN64/NS2xN64.nro
+#!https://github.com/blueshockz47/NS2xZilla/releases/download/v1.0.5/NS2xZilla-v1.0.5-SMB5-Install.zip@switch/NS2xZilla-SMB5/NS2xZilla.nro)ns2xzilla.nro
 #
 # THINGS TO ADD LATER
 #
@@ -225,7 +242,6 @@ https://github.com/Sank-kab/KaiVesper/releases/download/v0.7.2-beta/kaivesper.nr
 # https://github.com/OverkillLabs3/perfectdark-switch2/releases/download/v1.0.0/perfectdark-switch2-1.0.0.zip
 # https://github.com/OverkillLabs3/halflife-switch2/releases/download/v1.0.0/halflife-switch2-1.0.0.zip
 # https://github.com/mysterypaintwo/Starship-Switch2/releases/download/v1.1/starship-switch2-v1.1.zip
-# https://github.com/Olmectron/nx2-flow/releases/download/v0.6.6/kaihen-nx2-fork-hen-20261201.1-official.zip
 # https://github.com/HDErick/OpenBLOPS-NX/releases/download/1.1.1/OpenBLOPS-NX2.zip
 # https://github.com/irolup/skate3-nx2/releases/download/v1.0.0/skate3-nx2.zip
 # https://github.com/Bryce4643/Gravity-Rush-NX2/releases/download/v1.0.0/GravityRush-NX2-v1.0.0.zip
