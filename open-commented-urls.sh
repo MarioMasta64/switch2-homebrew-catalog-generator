@@ -9,6 +9,7 @@ if [[ "${github:0:1}" == "!" || "${github:0:1}" == "$" || "${github:0:1}" == "%"
 	zipurl="${github%@*}" #before
 	github="${zipurl}"
 fi
+if [[ "${github}" == *'%'* ]]; then github="${github%\%*}"; fi
 echo "github: ${github}"
 repository="${github%\/releases*}" #before
 firefox "${repository}"

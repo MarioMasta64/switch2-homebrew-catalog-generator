@@ -192,8 +192,9 @@ info["chiral-ftp"]='Chiral-FTP	 Herbrax	Tools	File manager & FTP Toolbox for And
 info["ns2-lang-tool"]='NS2 Language Tool	 SeanHeuc	Tools	Switch 2 system language and region tool. After changing the language, most system UI will not be applied. But new games and system applets will use the new language. On JP-only consoles a restart resets the system language to Japanese while the region stays.'
 info["romm2nx"]='romM2NX	porkchopkilla	Tools	A native RomM client for the jailbroken Nintendo Switch 2 (kaiHEN / Ounce homebrew). Browse your self-hosted RomM library on the console, download games straight to the SD card, and hand them off to your emulators from one place.'
 info["nx2-flow"]="NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that runs Switch 2 games straight from NUP files (homebrew, experimental). Requires SeanHuac's version of Kaihen. You can use hen-switcher to download SeanHeuc's Kaihen."
-info["hen-switcher"]='hen-switcher	Garnet0115	Tools	Switch between kaiHEN / okaihen / nx2-flow modified HEN profiles on Switch 2 — on-console, with snapshot, hash verification & rollback. Plugin manager included. JA/EN UI. Seems to be broken(?).'
+info["hen-switcher"]='hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.'
 info["nx2pc"]='NX2PC	EreCore	Tools	NX2PC is a homebrew application. It runs a complete Linux® environment on the console itself, with a desktop, a web browser, a terminal and a package manager. Nothing is streamed, the system software stays as it is, and the microSD card needs no extra partition. BIG DOWNLOAD ~1.5GB.'
+info["ouncetube"]="OunceTube	nyathea	Media	A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt 25 LTS (libcobalt.so, Evergreen arm64) as homebrew, with a loader and a Starboard 15 port. Not made or endorsed by Google or Nintendo."
 
 # Make Sure Entries Are 3 Or Less Rows Where Possible
 
@@ -246,6 +247,15 @@ if [[ "${version:0:1}" == "v" ]]; then version="${version:1}"; fi
 if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 forceupdate=0; if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 filename="${end#*\/}" #after
+forcefile=0
+if [[ "${filename}" == *'%'* ]]; then
+	forcefile=1
+	v4file="${filename#*\%}" #after
+	filename="${filename%\%*}" #before
+	github="${github%\%*}" #before
+else
+	v4file="launcher.${filename: -3}"
+fi
 echo "filename: ${filename}"
 echo "version: ${version}"
 repobase="${repository//https:\/\/github.com\//}"
@@ -373,7 +383,7 @@ if [[ "${extension}" == "zip" ]]; then
 printf "
 app	${name,,}	nro-zip	${version}	${information}
 repository	${repository}
-file	${bytes}	${sha256sum}	launcher.nro" >> ./github/catalog/catalog-v4.tsv
+file	${bytes}	${sha256sum}	${v4file//.zip/.nro}" >> ./github/catalog/catalog-v4.tsv
 if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-v4.tsv; fi
 printf "
@@ -384,7 +394,7 @@ if [[ "${extension}" == "nro" || "${extension}" == "iza" ]]; then
 printf "
 app	${name,,}	${extension}	${version}	${information}
 repository	${repository}
-file	${bytes}	${sha256sum}	${file}" >> ./github/catalog/catalog-v4.tsv
+file	${bytes}	${sha256sum}	${v4file}" >> ./github/catalog/catalog-v4.tsv
 if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-v4.tsv; fi
 printf "
