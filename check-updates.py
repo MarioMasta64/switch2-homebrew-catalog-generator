@@ -51,5 +51,6 @@ with requests.get(github, auth=(username,token)) as url:
     except KeyError:
         print("Something went wrong with " + github)
         with open('outdated.txt', "a") as outdatedfile:
-            outdatedfile.write("Something went wrong with " + github + "\n")
+            github = github.replace("https://api.github.com/repos/", "https://github.com/")
+            outdatedfile.write("# " + github + "\n")
         print(data)

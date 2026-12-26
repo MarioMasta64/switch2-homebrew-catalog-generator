@@ -1,112 +1,117 @@
-python3 check-updates.py https://api.github.com/repos/byizmysh/VacooTube/releases/latest 1.5.7 switch/vacootube; sleep 5
-python3 check-updates.py https://api.github.com/repos/byizmysh/BlitBun/releases/latest 1.15.8 switch/blitbun; sleep 5
-python3 check-updates.py https://api.github.com/repos/byizmysh/iz2s-cheese/releases/latest 0.9.6 switch/iz2s-cheese; sleep 5
-python3 check-updates.py https://api.github.com/repos/byizmysh/izpsx/releases/latest 0.5.3 switch/izpsx; sleep 5
-python3 check-updates.py https://api.github.com/repos/byizmysh/izps2/releases/latest 0.5.0 switch/izps2; sleep 5
-python3 check-updates.py https://api.github.com/repos/byizmysh/nup-library/releases/latest 1.2 switch/nup-library; sleep 5
-python3 check-updates.py https://api.github.com/repos/byizmysh/IZtwiNS2/releases/latest 0.11.0 switch/iztwins2; sleep 5
-python3 check-updates.py https://api.github.com/repos/byizmysh/IZDOOM/releases/latest 0.2.0 switch/izdoom; sleep 5
-python3 check-updates.py https://api.github.com/repos/NaGaa95/Cemu-nx/releases/latest 1.3.6 switch/cemu-nx; sleep 5
-python3 check-updates.py https://api.github.com/repos/NaGaa95/dolphin/releases/latest 1.2.5 switch/dolphin; sleep 5
-python3 check-updates.py https://api.github.com/repos/NaGaa95/vita3k-nx2/releases/latest 1.5.2 switch/vita3k-nx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/thcolin/gmca/releases/latest 1.5.0 switch/gmca; sleep 5
-python3 check-updates.py https://api.github.com/repos/shodowlo/chromium-nx/releases/latest 0.2.0 switch/chromium-nx; sleep 5
-python3 check-updates.py https://api.github.com/repos/Yonokid/YataiDON/releases/latest latest switch/yataidon; sleep 5
-python3 check-updates.py https://api.github.com/repos/s8n/blacklist-tool/releases/latest 1.1.0 switch/blacklist-tool; sleep 5
-python3 check-updates.py https://api.github.com/repos/davidkalil10/n-launcher/releases/latest 0.0.45 switch/n-launcher; sleep 5
-python3 check-updates.py https://api.github.com/repos/flex36ty/game-vault/releases/latest 0.4.5 switch/game-vault; sleep 5
-python3 check-updates.py https://api.github.com/repos/s8n/cheeky-nands/releases/latest 0.2 switch/cheeky-nands; sleep 5
-python3 check-updates.py https://api.github.com/repos/BlafKing/KaiDump/releases/latest 1.1.1 switch/kaidump; sleep 5
-python3 check-updates.py https://api.github.com/repos/shodowlo/nx-torrent-player/releases/latest 0.6.0 switch/nx-torrent-player; sleep 5
-python3 check-updates.py https://api.github.com/repos/venustrikes/ouncemtp/releases/latest 1.1.0 switch/ouncemtp; sleep 5
-python3 check-updates.py https://api.github.com/repos/HerXayah/brewstore/releases/latest 1.6.2 switch/brewstore; sleep 5
-python3 check-updates.py https://api.github.com/repos/TheAJLive/Cemu-NX2/releases/latest 1.4.1 switch/cemu-nx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/Rodpad/SW2Transfer/releases/latest 2.2.2 switch/sw2transfer; sleep 5
-python3 check-updates.py https://api.github.com/repos/cainan-c/reset-launch-version/releases/latest latest switch/reset-launch-version; sleep 5
-python3 check-updates.py https://api.github.com/repos/Rodpad/SW2NES/releases/latest 2.18.2 switch/sw2nes; sleep 5
-python3 check-updates.py https://api.github.com/repos/chiaki-ng/akira/releases/latest 1.0.9 switch/akira; sleep 5
-python3 check-updates.py https://api.github.com/repos/davidkalil10/super-moonlight-nx2/releases/latest 1.0.0 switch/super-moonlight-nx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/Aster145/JKSV-NS2/releases/latest 1.0.2 switch/jksv-ns2; sleep 5
-python3 check-updates.py https://api.github.com/repos/XITRIX/ppsspp-xitrix/releases/latest 0.1.0 switch/ppsspp-xitrix; sleep 5
-python3 check-updates.py https://api.github.com/repos/wowilookgood/Checkpoint/releases/latest 5.3.0-switch2-3 switch/checkpoint; sleep 5
-python3 check-updates.py https://api.github.com/repos/Olmectron/eden/releases/latest 0.7.0 switch/eden; sleep 5
-python3 check-updates.py https://api.github.com/repos/wowilookgood/kaizhar/releases/latest 2126.2-kaizhar3 switch/kaizhar; sleep 5
-python3 check-updates.py https://api.github.com/repos/Rodpad/SW2PS2/releases/latest 1.8.2 switch/sw2ps2; sleep 5
-python3 check-updates.py https://api.github.com/repos/Sank-kab/KaiTube/releases/latest 1.1.0 switch/kaitube; sleep 5
-python3 check-updates.py https://api.github.com/repos/Olmectron/toronja/releases/latest 0.9.37 switch/toronja; sleep 5
-python3 check-updates.py https://api.github.com/repos/mizuiroame/kaiplayer/releases/latest 1.8.0 switch/kaiplayer; sleep 5
-python3 check-updates.py https://api.github.com/repos/mizuiroame/kaivideo/releases/latest 1.18.0 switch/kaivideo; sleep 5
-python3 check-updates.py https://api.github.com/repos/H644b/Moader/releases/latest 4.0.0 switch/moader; sleep 5
-python3 check-updates.py https://api.github.com/repos/Olmectron/dekopon/releases/latest 0.9.1 switch/dekopon; sleep 5
-python3 check-updates.py https://api.github.com/repos/thedavidweng/kailocale/releases/latest 0.1.1 switch/kailocale; sleep 5
-python3 check-updates.py https://api.github.com/repos/sh00kapic/nhse/releases/latest 4.2.0 switch/nhse; sleep 5
-python3 check-updates.py https://api.github.com/repos/shubshub/sshd/releases/latest 1.0.0 switch/sshd; sleep 5
-python3 check-updates.py https://api.github.com/repos/wowilookgood/NXGallery/releases/latest 2.0.0-switch2-1 switch/nxgallery; sleep 5
-python3 check-updates.py https://api.github.com/repos/nyathea/OunceCord/releases/latest 0.2.1-beta switch/ouncecord; sleep 5
-python3 check-updates.py https://api.github.com/repos/souldbminerr/90DNS-Tester/releases/latest 1.0.5-Ounce switch/90dns-tester; sleep 5
-python3 check-updates.py https://api.github.com/repos/davidkalil10/green-nx/releases/latest 1.0.31pre1-switch2 switch/green-nx; sleep 5
-python3 check-updates.py https://api.github.com/repos/mizuiroame/kaireader/releases/latest 1.3.0 switch/kaireader; sleep 5
-python3 check-updates.py https://api.github.com/repos/Clutch0011/melonDS-NX2/releases/latest 3.0 switch/melonds-nx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/jackspence7/mgba/releases/latest 1.0.0 switch/mgba; sleep 5
-python3 check-updates.py https://api.github.com/repos/wowilookgood/PKSM/releases/latest 10.4.0-switch2-1 switch/pksm; sleep 5
-python3 check-updates.py https://api.github.com/repos/coldbreathAI/Switch2Homebrew-Store/releases/latest 0.5.2 switch/switch2homebrew-store; sleep 5
-python3 check-updates.py https://api.github.com/repos/davidkalil10/Switch2NOW/releases/latest 1.3.0 switch/switch2now; sleep 5
-python3 check-updates.py https://api.github.com/repos/Lucaspec72/switchfin-nx2/releases/latest 1.0.3 switch/switchfin-nx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/githubuser77777/abreloaded/releases/latest 1.0.2 switch/abreloaded; sleep 5
-python3 check-updates.py https://api.github.com/repos/souldbminerr/bad-apple/releases/latest bad_apple_ounce switch/bad-apple; sleep 5
-python3 check-updates.py https://api.github.com/repos/Cerebral-Context/DevilutionX/releases/latest Switch-2-port switch/devilutionx; sleep 5
-python3 check-updates.py https://api.github.com/repos/souldbminerr/openrct2/releases/latest 1.0-ounce switch/openrct2; sleep 5
-python3 check-updates.py https://api.github.com/repos/davidkalil10/StremNX2/releases/latest 0.3.2 switch/stremnx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/Rodpad/SW2SNES/releases/latest 1.6.2 switch/sw2snes; sleep 5
-python3 check-updates.py https://api.github.com/repos/mizuiroame/kairadio/releases/latest 1.7.0 switch/kairadio; sleep 5
-python3 check-updates.py https://api.github.com/repos/PennyLoafer5/nces/releases/latest release switch/nces; sleep 5
-python3 check-updates.py https://api.github.com/repos/Rix565/ounce-donut/releases/latest 1.0 switch/ounce-donut; sleep 5
-python3 check-updates.py https://api.github.com/repos/nyathea/OunceSX2/releases/latest 1.1 switch/ouncesx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/davidkalil10/ppsspp-davidkalil/releases/latest 1.1.9 switch/ppsspp-davidkalil; sleep 5
-python3 check-updates.py https://api.github.com/repos/davidkalil10/switch2iptv/releases/latest 1.0.8 switch/switch2iptv; sleep 5
-python3 check-updates.py https://api.github.com/repos/thedavidweng/wiliwili-plus/releases/latest 1.6.3 switch/wiliwili-plus; sleep 5
-python3 check-updates.py https://api.github.com/repos/kurumuz/chocolate-doom/releases/latest 20261114 switch/chocolate-doom; sleep 5
-python3 check-updates.py https://api.github.com/repos/souldbminerr/internal-speakers/releases/latest 1.0.0-ounce switch/internal-speakers; sleep 5
-python3 check-updates.py https://api.github.com/repos/NoelleTGS/ounsu/releases/latest 2026.1117.0 switch/ounsu; sleep 5
-python3 check-updates.py https://api.github.com/repos/d0vere/punktfunk/releases/latest 0.1.0 switch/punktfunk; sleep 5
-python3 check-updates.py https://api.github.com/repos/misshexa66/SRB2-Ounce/releases/latest 2.2.15 switch/srb2-ounce; sleep 5
-python3 check-updates.py https://api.github.com/repos/ac1dburnz/melonds/releases/latest 0.8.3-s2-test.1 switch/melonds; sleep 5
-python3 check-updates.py https://api.github.com/repos/sh00kapic/pkforge-animated/releases/latest 0.7.5 switch/pkforge-animated; sleep 5
-python3 check-updates.py https://api.github.com/repos/sh00kapic/pkforge/releases/latest 0.7.5 switch/pkforge; sleep 5
-python3 check-updates.py https://api.github.com/repos/HunterMario/smw/releases/latest 2.0.0-oz5 switch/smw; sleep 5
-python3 check-updates.py https://api.github.com/repos/DidierSardine/UZDoom-NX2/releases/latest 0.1.4 switch/uzdoom-nx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/StrongEnough295/buttonbreak-switch2/releases/latest 1.0 switch/buttonbreak-switch2; sleep 5
-python3 check-updates.py https://api.github.com/repos/mizuiroame/kaicards/releases/latest 1.2.1 switch/kaicards; sleep 5
-python3 check-updates.py https://api.github.com/repos/davidkalil10/netsurf/releases/latest 3.12-switch2 switch/netsurf; sleep 5
-python3 check-updates.py https://api.github.com/repos/ya-v-ia/nxengine-evo/releases/latest 2.6.5-oz switch/nxengine-evo; sleep 5
-python3 check-updates.py https://api.github.com/repos/Netfreak25/scummvm/releases/latest 2026.4.0-s2.5 switch/scummvm; sleep 5
-python3 check-updates.py https://api.github.com/repos/OverkillLabs3/sdbench/releases/latest 1.0.0 switch/sdbench; sleep 5
-python3 check-updates.py https://api.github.com/repos/NaGaa95/sphaira/releases/latest 1.1.5 switch/sphaira; sleep 5
-python3 check-updates.py https://api.github.com/repos/RobinVRL/beatsaber/releases/latest 1408-0.2.0 switch/beatsaber; sleep 5
-python3 check-updates.py https://api.github.com/repos/AlexTech01/local-update-tool/releases/latest 1.1.0 switch/local-update-tool; sleep 5
-python3 check-updates.py https://api.github.com/repos/Hinoaaaaaf212/SeedSwap/releases/latest 1.12.0 switch/seedswap; sleep 5
-python3 check-updates.py https://api.github.com/repos/onijuiku-rgb/NS2-FWFTP/releases/latest 1.2.0 switch/ns2-fwftp; sleep 5
-python3 check-updates.py https://api.github.com/repos/ariankordi/miiport/releases/latest 0.2.0 switch/miiport; sleep 5
-python3 check-updates.py https://api.github.com/repos/xiangpenpendexiaoye/ouncecake/releases/latest 0.2.17 switch/ouncecake; sleep 5
-python3 check-updates.py https://api.github.com/repos/theOcarinaGuy/hozon/releases/latest 0.2.4 switch/hozon; sleep 5
-python3 check-updates.py https://api.github.com/repos/thedavidweng/kaibench/releases/latest 0.1.0 switch/kaibench; sleep 5
-python3 check-updates.py https://api.github.com/repos/mizuiroame/kaiphotos/releases/latest 1.1.0 switch/kaiphotos; sleep 5
-python3 check-updates.py https://api.github.com/repos/mizuiroame/kaicanvas/releases/latest 1.1.0 switch/kaicanvas; sleep 5
-python3 check-updates.py https://api.github.com/repos/mizuiroame/kaijam/releases/latest 1.1.0 switch/kaijam; sleep 5
-python3 check-updates.py https://api.github.com/repos/mizuiroame/kaijisho/releases/latest 1.1.0 switch/kaijisho; sleep 5
-python3 check-updates.py https://api.github.com/repos/shodowlo/firefox-ounce/releases/latest 0.1.0 switch/firefox-ounce; sleep 5
-python3 check-updates.py https://api.github.com/repos/ouncebrew/hpak/releases/latest 1.0.0 switch/hpak; sleep 5
-python3 check-updates.py https://api.github.com/repos/ignotusbucius/kodi/releases/latest 0.3.0-re39e switch/kodi; sleep 5
-python3 check-updates.py https://api.github.com/repos/NerdsMcGee/retroarch/releases/latest switch2-0.5.4 switch/retroarch; sleep 5
-python3 check-updates.py https://api.github.com/repos/Shinygati/Seedsow-Save-Updater/releases/latest 1.0.0 switch/seedsow-save-updater; sleep 5
-python3 check-updates.py https://api.github.com/repos/0400c3f00006e000/ounce-avatar-tool/releases/latest release switch/ounce-avatar-tool; sleep 5
-python3 check-updates.py https://api.github.com/repos/blueshockz47/NS2xUSBDirect/releases/latest 0.6.1-RC1 switch/ns2xusbdirect; sleep 5
-python3 check-updates.py https://api.github.com/repos/Lucaspec72/MilkyTrackerNX2/releases/latest 1.0.0 switch/milkytrackernx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/pdapandapda/Kirikiroid2-NX2/releases/latest 1.0.3 switch/kirikiroid2-nx2; sleep 5
-python3 check-updates.py https://api.github.com/repos/Bryce4643/kaicheat-manager/releases/latest 0.6.1 switch/kaicheat-manager; sleep 5
-python3 check-updates.py https://api.github.com/repos/ouncebrew/kaihen-updater/releases/latest 1.0.0 switch/kaihen-updater; sleep 5
-python3 check-updates.py https://api.github.com/repos/MarioMasta64/Jinki-Save-Updater/releases/latest 1.0.0 switch/jinki-save-updater; sleep 5
-python3 check-updates.py https://api.github.com/repos/Kupie/game-key-card-placeholder-installer/releases/latest 0.1a switch/game-key-card-placeholder-installer; sleep 5
-python3 check-updates.py https://api.github.com/repos/Kupie/local-update-tool-gkc/releases/latest 1.1.1 switch/local-update-tool-gkc; sleep 5
-python3 check-updates.py https://api.github.com/repos/SeanHeuc/Civ-Autoloader/releases/latest 1.7.0-beta switch/civ-autoloader; sleep 5
-python3 check-updates.py https://api.github.com/repos/Sank-kab/KaiVesper/releases/latest 0.7.2-beta switch/kaivesper; sleep 5
+echo https://api.github.com/repos/byizmysh/VacooTube/releases/latest 1.5.7 switch/vacootube; python3 check-updates.py https://api.github.com/repos/byizmysh/VacooTube/releases/latest 1.5.7 switch/vacootube; sleep 5
+echo https://api.github.com/repos/byizmysh/BlitBun/releases/latest 1.15.8 switch/blitbun; python3 check-updates.py https://api.github.com/repos/byizmysh/BlitBun/releases/latest 1.15.8 switch/blitbun; sleep 5
+echo https://api.github.com/repos/byizmysh/iz2s-cheese/releases/latest 0.9.6 switch/iz2s-cheese; python3 check-updates.py https://api.github.com/repos/byizmysh/iz2s-cheese/releases/latest 0.9.6 switch/iz2s-cheese; sleep 5
+echo https://api.github.com/repos/byizmysh/IZPSX-emulator/releases/latest 0.5.3 switch/izpsx; python3 check-updates.py https://api.github.com/repos/byizmysh/IZPSX-emulator/releases/latest 0.5.3 switch/izpsx; sleep 5
+echo https://api.github.com/repos/byizmysh/IZPS2-emulator/releases/latest 0.5.0 switch/izps2; python3 check-updates.py https://api.github.com/repos/byizmysh/IZPS2-emulator/releases/latest 0.5.0 switch/izps2; sleep 5
+echo https://api.github.com/repos/byizmysh/nx2-brerun/releases/latest 1.2 switch/nup-library; python3 check-updates.py https://api.github.com/repos/byizmysh/nx2-brerun/releases/latest 1.2 switch/nup-library; sleep 5
+echo https://api.github.com/repos/byizmysh/IZtwiNS2/releases/latest 0.11.0 switch/iztwins2; python3 check-updates.py https://api.github.com/repos/byizmysh/IZtwiNS2/releases/latest 0.11.0 switch/iztwins2; sleep 5
+echo https://api.github.com/repos/byizmysh/IZDOOM/releases/latest 0.2.0 switch/izdoom; python3 check-updates.py https://api.github.com/repos/byizmysh/IZDOOM/releases/latest 0.2.0 switch/izdoom; sleep 5
+echo https://api.github.com/repos/NaGaa95/Cemu-nx/releases/latest 1.3.6 switch/cemu-nx; python3 check-updates.py https://api.github.com/repos/NaGaa95/Cemu-nx/releases/latest 1.3.6 switch/cemu-nx; sleep 5
+echo https://api.github.com/repos/NaGaa95/dolphin-nx/releases/latest 1.2.5 switch/dolphin; python3 check-updates.py https://api.github.com/repos/NaGaa95/dolphin-nx/releases/latest 1.2.5 switch/dolphin; sleep 5
+echo https://api.github.com/repos/NaGaa95/Vita3K-nx/releases/latest 1.5.2 switch/vita3k-nx2; python3 check-updates.py https://api.github.com/repos/NaGaa95/Vita3K-nx/releases/latest 1.5.2 switch/vita3k-nx2; sleep 5
+echo https://api.github.com/repos/thcolin/gamepad-media-center-aggregator/releases/latest 1.5.0 switch/gmca; python3 check-updates.py https://api.github.com/repos/thcolin/gamepad-media-center-aggregator/releases/latest 1.5.0 switch/gmca; sleep 5
+echo https://api.github.com/repos/shodowlo/chromium-nx/releases/latest 0.2.0 switch/chromium-nx; python3 check-updates.py https://api.github.com/repos/shodowlo/chromium-nx/releases/latest 0.2.0 switch/chromium-nx; sleep 5
+echo https://api.github.com/repos/Yonokid/YataiDON/releases/latest latest switch/yataidon; python3 check-updates.py https://api.github.com/repos/Yonokid/YataiDON/releases/latest latest switch/yataidon; sleep 5
+echo https://api.github.com/repos/s8n/blacklist-tool/releases/latest 1.1.0 switch/blacklist-tool; python3 check-updates.py https://api.github.com/repos/s8n/blacklist-tool/releases/latest 1.1.0 switch/blacklist-tool; sleep 5
+echo https://api.github.com/repos/davidkalil10/n-launcher/releases/latest 0.0.49 switch/n-launcher; python3 check-updates.py https://api.github.com/repos/davidkalil10/n-launcher/releases/latest 0.0.49 switch/n-launcher; sleep 5
+echo https://api.github.com/repos/flex36ty/switch2-gamevault/releases/latest 0.4.5 switch/game-vault; python3 check-updates.py https://api.github.com/repos/flex36ty/switch2-gamevault/releases/latest 0.4.5 switch/game-vault; sleep 5
+echo https://api.github.com/repos/s8n/cheeky-nands/releases/latest 0.2 switch/cheeky-nands; python3 check-updates.py https://api.github.com/repos/s8n/cheeky-nands/releases/latest 0.2 switch/cheeky-nands; sleep 5
+echo https://api.github.com/repos/BlafKing/KaiDump/releases/latest 1.1.1 switch/kaidump; python3 check-updates.py https://api.github.com/repos/BlafKing/KaiDump/releases/latest 1.1.1 switch/kaidump; sleep 5
+echo https://api.github.com/repos/shodowlo/nx-torrent-player/releases/latest 0.6.0 switch/nx-torrent-player; python3 check-updates.py https://api.github.com/repos/shodowlo/nx-torrent-player/releases/latest 0.6.0 switch/nx-torrent-player; sleep 5
+echo https://api.github.com/repos/venustrikes/ouncemtp/releases/latest 1.1.0 switch/ouncemtp; python3 check-updates.py https://api.github.com/repos/venustrikes/ouncemtp/releases/latest 1.1.0 switch/ouncemtp; sleep 5
+echo https://api.github.com/repos/HerXayah/brewstore/releases/latest 1.6.2 switch/brewstore; python3 check-updates.py https://api.github.com/repos/HerXayah/brewstore/releases/latest 1.6.2 switch/brewstore; sleep 5
+echo https://api.github.com/repos/TheAJLive/Cemu-NX2/releases/latest 1.4.1 switch/cemu-nx2; python3 check-updates.py https://api.github.com/repos/TheAJLive/Cemu-NX2/releases/latest 1.4.1 switch/cemu-nx2; sleep 5
+echo https://api.github.com/repos/Rodpad/SW2Transfer/releases/latest 2.2.2 switch/sw2transfer; python3 check-updates.py https://api.github.com/repos/Rodpad/SW2Transfer/releases/latest 2.2.2 switch/sw2transfer; sleep 5
+echo https://api.github.com/repos/cainan-c/reset-launch-version/releases/latest latest switch/reset-launch-version; python3 check-updates.py https://api.github.com/repos/cainan-c/reset-launch-version/releases/latest latest switch/reset-launch-version; sleep 5
+echo https://api.github.com/repos/Rodpad/SW2NES/releases/latest 2.18.2 switch/sw2nes; python3 check-updates.py https://api.github.com/repos/Rodpad/SW2NES/releases/latest 2.18.2 switch/sw2nes; sleep 5
+echo https://api.github.com/repos/chiaki-ng/akira-ounce/releases/latest 1.1.0 switch/akira; python3 check-updates.py https://api.github.com/repos/chiaki-ng/akira-ounce/releases/latest 1.1.0 switch/akira; sleep 5
+echo https://api.github.com/repos/davidkalil10/super-moonlight-nx2/releases/latest 1.0.0 switch/super-moonlight-nx2; python3 check-updates.py https://api.github.com/repos/davidkalil10/super-moonlight-nx2/releases/latest 1.0.0 switch/super-moonlight-nx2; sleep 5
+echo https://api.github.com/repos/Aster145/JKSV-NS2/releases/latest 1.0.2 switch/jksv-ns2; python3 check-updates.py https://api.github.com/repos/Aster145/JKSV-NS2/releases/latest 1.0.2 switch/jksv-ns2; sleep 5
+echo https://api.github.com/repos/XITRIX/ppsspp-nx2/releases/latest 0.1.0 switch/ppsspp-xitrix; python3 check-updates.py https://api.github.com/repos/XITRIX/ppsspp-nx2/releases/latest 0.1.0 switch/ppsspp-xitrix; sleep 5
+echo https://api.github.com/repos/wowilookgood/Checkpoint/releases/latest 5.3.0-switch2-3 switch/checkpoint; python3 check-updates.py https://api.github.com/repos/wowilookgood/Checkpoint/releases/latest 5.3.0-switch2-3 switch/checkpoint; sleep 5
+echo https://api.github.com/repos/Olmectron/eden-switch2-poc/releases/latest 0.7.0 switch/eden; python3 check-updates.py https://api.github.com/repos/Olmectron/eden-switch2-poc/releases/latest 0.7.0 switch/eden; sleep 5
+echo https://api.github.com/repos/wowilookgood/kaizhar/releases/latest 2126.2-kaizhar3 switch/kaizhar; python3 check-updates.py https://api.github.com/repos/wowilookgood/kaizhar/releases/latest 2126.2-kaizhar3 switch/kaizhar; sleep 5
+echo https://api.github.com/repos/Rodpad/SW2PS2/releases/latest 1.8.2 switch/sw2ps2; python3 check-updates.py https://api.github.com/repos/Rodpad/SW2PS2/releases/latest 1.8.2 switch/sw2ps2; sleep 5
+echo https://api.github.com/repos/Sank-kab/KaiTube/releases/latest 1.1.0 switch/kaitube; python3 check-updates.py https://api.github.com/repos/Sank-kab/KaiTube/releases/latest 1.1.0 switch/kaitube; sleep 5
+echo https://api.github.com/repos/Olmectron/toronja/releases/latest 0.9.37 switch/toronja; python3 check-updates.py https://api.github.com/repos/Olmectron/toronja/releases/latest 0.9.37 switch/toronja; sleep 5
+echo https://api.github.com/repos/mizuiroame/kaiplayer/releases/latest 1.8.0 switch/kaiplayer; python3 check-updates.py https://api.github.com/repos/mizuiroame/kaiplayer/releases/latest 1.8.0 switch/kaiplayer; sleep 5
+echo https://api.github.com/repos/mizuiroame/kaivideo/releases/latest 1.18.0 switch/kaivideo; python3 check-updates.py https://api.github.com/repos/mizuiroame/kaivideo/releases/latest 1.18.0 switch/kaivideo; sleep 5
+echo https://api.github.com/repos/H644b/Moader/releases/latest 4.0.0 switch/moader; python3 check-updates.py https://api.github.com/repos/H644b/Moader/releases/latest 4.0.0 switch/moader; sleep 5
+echo https://api.github.com/repos/Olmectron/dekopon/releases/latest 0.9.1 switch/dekopon; python3 check-updates.py https://api.github.com/repos/Olmectron/dekopon/releases/latest 0.9.1 switch/dekopon; sleep 5
+echo https://api.github.com/repos/thedavidweng/kailocale/releases/latest 0.1.1 switch/kailocale; python3 check-updates.py https://api.github.com/repos/thedavidweng/kailocale/releases/latest 0.1.1 switch/kailocale; sleep 5
+echo https://api.github.com/repos/sh00kapic/nhse/releases/latest 4.2.0 switch/nhse; python3 check-updates.py https://api.github.com/repos/sh00kapic/nhse/releases/latest 4.2.0 switch/nhse; sleep 5
+echo https://api.github.com/repos/shubshub/sshd-switch2/releases/latest 1.0.0 switch/sshd; python3 check-updates.py https://api.github.com/repos/shubshub/sshd-switch2/releases/latest 1.0.0 switch/sshd; sleep 5
+echo https://api.github.com/repos/wowilookgood/NXGallery/releases/latest 2.0.0-switch2-1 switch/nxgallery; python3 check-updates.py https://api.github.com/repos/wowilookgood/NXGallery/releases/latest 2.0.0-switch2-1 switch/nxgallery; sleep 5
+echo https://api.github.com/repos/nyathea/OunceCord/releases/latest 0.3-beta switch/ouncecord; python3 check-updates.py https://api.github.com/repos/nyathea/OunceCord/releases/latest 0.3-beta switch/ouncecord; sleep 5
+echo https://api.github.com/repos/souldbminerr/90DNS-Tester/releases/latest 1.0.5-Ounce switch/90dns-tester; python3 check-updates.py https://api.github.com/repos/souldbminerr/90DNS-Tester/releases/latest 1.0.5-Ounce switch/90dns-tester; sleep 5
+echo https://api.github.com/repos/davidkalil10/green-nx_switch-2/releases/latest 1.0.31pre1-switch2 switch/green-nx; python3 check-updates.py https://api.github.com/repos/davidkalil10/green-nx_switch-2/releases/latest 1.0.31pre1-switch2 switch/green-nx; sleep 5
+echo https://api.github.com/repos/mizuiroame/kaireader/releases/latest 1.3.0 switch/kaireader; python3 check-updates.py https://api.github.com/repos/mizuiroame/kaireader/releases/latest 1.3.0 switch/kaireader; sleep 5
+echo https://api.github.com/repos/Clutch0011/melonDS-NX2/releases/latest 3.0 switch/melonds-nx2; python3 check-updates.py https://api.github.com/repos/Clutch0011/melonDS-NX2/releases/latest 3.0 switch/melonds-nx2; sleep 5
+echo https://api.github.com/repos/jackspence7/GBA-kaiHEN/releases/latest 1.0.0 switch/mgba; python3 check-updates.py https://api.github.com/repos/jackspence7/GBA-kaiHEN/releases/latest 1.0.0 switch/mgba; sleep 5
+echo https://api.github.com/repos/wowilookgood/PKSM/releases/latest 10.4.0-switch2-1 switch/pksm; python3 check-updates.py https://api.github.com/repos/wowilookgood/PKSM/releases/latest 10.4.0-switch2-1 switch/pksm; sleep 5
+echo https://api.github.com/repos/coldbreathAI/Switch2Homebrew-Store/releases/latest 0.5.2 switch/switch2homebrew-store; python3 check-updates.py https://api.github.com/repos/coldbreathAI/Switch2Homebrew-Store/releases/latest 0.5.2 switch/switch2homebrew-store; sleep 5
+echo https://api.github.com/repos/davidkalil10/Switch2NOW/releases/latest 1.3.0 switch/switch2now; python3 check-updates.py https://api.github.com/repos/davidkalil10/Switch2NOW/releases/latest 1.3.0 switch/switch2now; sleep 5
+echo https://api.github.com/repos/Lucaspec72/switchfin/releases/latest 1.0.3 switch/switchfin-nx2; python3 check-updates.py https://api.github.com/repos/Lucaspec72/switchfin/releases/latest 1.0.3 switch/switchfin-nx2; sleep 5
+echo https://api.github.com/repos/githubuser77777/abreloaded_nx2/releases/latest 1.0.0-v4.8 switch/abreloaded; python3 check-updates.py https://api.github.com/repos/githubuser77777/abreloaded_nx2/releases/latest 1.0.0-v4.8 switch/abreloaded; sleep 5
+echo https://api.github.com/repos/souldbminerr/bad-apple-switch/releases/latest bad_apple_ounce switch/bad-apple; python3 check-updates.py https://api.github.com/repos/souldbminerr/bad-apple-switch/releases/latest bad_apple_ounce switch/bad-apple; sleep 5
+echo https://api.github.com/repos/Cerebral-Context/DevilutionX/releases/latest Switch-2-port switch/devilutionx; python3 check-updates.py https://api.github.com/repos/Cerebral-Context/DevilutionX/releases/latest Switch-2-port switch/devilutionx; sleep 5
+echo https://api.github.com/repos/souldbminerr/OpenRCT2-Switch/releases/latest 1.0-ounce switch/openrct2; python3 check-updates.py https://api.github.com/repos/souldbminerr/OpenRCT2-Switch/releases/latest 1.0-ounce switch/openrct2; sleep 5
+echo https://api.github.com/repos/davidkalil10/StremNX2/releases/latest 0.3.2 switch/stremnx2; python3 check-updates.py https://api.github.com/repos/davidkalil10/StremNX2/releases/latest 0.3.2 switch/stremnx2; sleep 5
+echo https://api.github.com/repos/Rodpad/SW2SNES/releases/latest 1.6.2 switch/sw2snes; python3 check-updates.py https://api.github.com/repos/Rodpad/SW2SNES/releases/latest 1.6.2 switch/sw2snes; sleep 5
+echo https://api.github.com/repos/mizuiroame/kairadio/releases/latest 1.7.0 switch/kairadio; python3 check-updates.py https://api.github.com/repos/mizuiroame/kairadio/releases/latest 1.7.0 switch/kairadio; sleep 5
+echo https://api.github.com/repos/PennyLoafer5/nces-switch2/releases/latest release switch/nces; python3 check-updates.py https://api.github.com/repos/PennyLoafer5/nces-switch2/releases/latest release switch/nces; sleep 5
+echo https://api.github.com/repos/Rix565/ouncedonut/releases/latest 1.0 switch/ounce-donut; python3 check-updates.py https://api.github.com/repos/Rix565/ouncedonut/releases/latest 1.0 switch/ounce-donut; sleep 5
+echo https://api.github.com/repos/nyathea/OunceSX2/releases/latest 1.1 switch/ouncesx2; python3 check-updates.py https://api.github.com/repos/nyathea/OunceSX2/releases/latest 1.1 switch/ouncesx2; sleep 5
+echo https://api.github.com/repos/davidkalil10/ppsspp-nx2/releases/latest 1.1.9 switch/ppsspp-davidkalil; python3 check-updates.py https://api.github.com/repos/davidkalil10/ppsspp-nx2/releases/latest 1.1.9 switch/ppsspp-davidkalil; sleep 5
+echo https://api.github.com/repos/davidkalil10/switch2iptv/releases/latest 1.0.8 switch/switch2iptv; python3 check-updates.py https://api.github.com/repos/davidkalil10/switch2iptv/releases/latest 1.0.8 switch/switch2iptv; sleep 5
+echo https://api.github.com/repos/thedavidweng/wiliwili-plus/releases/latest 1.6.3 switch/wiliwili-plus; python3 check-updates.py https://api.github.com/repos/thedavidweng/wiliwili-plus/releases/latest 1.6.3 switch/wiliwili-plus; sleep 5
+echo https://api.github.com/repos/kurumuz/chocolate-doom-nx/releases/latest 20261114 switch/chocolate-doom; python3 check-updates.py https://api.github.com/repos/kurumuz/chocolate-doom-nx/releases/latest 20261114 switch/chocolate-doom; sleep 5
+echo https://api.github.com/repos/souldbminerr/switch_internal_speakers_nro/releases/latest 1.0.0-ounce switch/internal-speakers; python3 check-updates.py https://api.github.com/repos/souldbminerr/switch_internal_speakers_nro/releases/latest 1.0.0-ounce switch/internal-speakers; sleep 5
+echo https://api.github.com/repos/NoelleTGS/ounsu/releases/latest 2026.1225.0 switch/ounsu; python3 check-updates.py https://api.github.com/repos/NoelleTGS/ounsu/releases/latest 2026.1225.0 switch/ounsu; sleep 5
+echo https://api.github.com/repos/d0vere/punktfunk-client-switch2/releases/latest 0.1.0 switch/punktfunk; python3 check-updates.py https://api.github.com/repos/d0vere/punktfunk-client-switch2/releases/latest 0.1.0 switch/punktfunk; sleep 5
+echo https://api.github.com/repos/misshexa66/SRB2-Ounce/releases/latest 2.2.15 switch/srb2-ounce; python3 check-updates.py https://api.github.com/repos/misshexa66/SRB2-Ounce/releases/latest 2.2.15 switch/srb2-ounce; sleep 5
+echo https://api.github.com/repos/ac1dburnz/melonDS-switch2/releases/latest 0.8.3-s2-test.1 switch/melonds; python3 check-updates.py https://api.github.com/repos/ac1dburnz/melonDS-switch2/releases/latest 0.8.3-s2-test.1 switch/melonds; sleep 5
+echo https://api.github.com/repos/sh00kapic/PKForge-Switch2/releases/latest 0.7.5 switch/pkforge-animated; python3 check-updates.py https://api.github.com/repos/sh00kapic/PKForge-Switch2/releases/latest 0.7.5 switch/pkforge-animated; sleep 5
+echo https://api.github.com/repos/sh00kapic/PKForge-Switch2/releases/latest 0.7.5 switch/pkforge; python3 check-updates.py https://api.github.com/repos/sh00kapic/PKForge-Switch2/releases/latest 0.7.5 switch/pkforge; sleep 5
+echo https://api.github.com/repos/HunterMario/supermariowar-oz/releases/latest 2.0.0-oz5 switch/smw; python3 check-updates.py https://api.github.com/repos/HunterMario/supermariowar-oz/releases/latest 2.0.0-oz5 switch/smw; sleep 5
+echo https://api.github.com/repos/DidierSardine/UZDoom-NX2/releases/latest 0.1.4 switch/uzdoom-nx2; python3 check-updates.py https://api.github.com/repos/DidierSardine/UZDoom-NX2/releases/latest 0.1.4 switch/uzdoom-nx2; sleep 5
+echo https://api.github.com/repos/StrongEnough295/ButtonBreakSwitch2/releases/latest 1.0 switch/buttonbreak-switch2; python3 check-updates.py https://api.github.com/repos/StrongEnough295/ButtonBreakSwitch2/releases/latest 1.0 switch/buttonbreak-switch2; sleep 5
+echo https://api.github.com/repos/mizuiroame/kaicards/releases/latest 1.2.1 switch/kaicards; python3 check-updates.py https://api.github.com/repos/mizuiroame/kaicards/releases/latest 1.2.1 switch/kaicards; sleep 5
+echo https://api.github.com/repos/davidkalil10/netsurf-switch2/releases/latest 3.12-switch2 switch/netsurf; python3 check-updates.py https://api.github.com/repos/davidkalil10/netsurf-switch2/releases/latest 3.12-switch2 switch/netsurf; sleep 5
+echo https://api.github.com/repos/ya-v-ia/ounce-nxengine-evo/releases/latest 2.6.5-oz switch/nxengine-evo; python3 check-updates.py https://api.github.com/repos/ya-v-ia/ounce-nxengine-evo/releases/latest 2.6.5-oz switch/nxengine-evo; sleep 5
+echo https://api.github.com/repos/Netfreak25/scummvm-s2/releases/latest 2026.4.0-s2.5 switch/scummvm; python3 check-updates.py https://api.github.com/repos/Netfreak25/scummvm-s2/releases/latest 2026.4.0-s2.5 switch/scummvm; sleep 5
+echo https://api.github.com/repos/OverkillLabs3/sdbench-nx2/releases/latest 1.0.0 switch/sdbench; python3 check-updates.py https://api.github.com/repos/OverkillLabs3/sdbench-nx2/releases/latest 1.0.0 switch/sdbench; sleep 5
+echo https://api.github.com/repos/NaGaa95/sphaira/releases/latest 1.1.6 switch/sphaira; python3 check-updates.py https://api.github.com/repos/NaGaa95/sphaira/releases/latest 1.1.6 switch/sphaira; sleep 5
+echo https://api.github.com/repos/RobinVRL/Beatsaber-NSW/releases/latest 1408-0.2.0 switch/beatsaber; python3 check-updates.py https://api.github.com/repos/RobinVRL/Beatsaber-NSW/releases/latest 1408-0.2.0 switch/beatsaber; sleep 5
+echo https://api.github.com/repos/AlexTech01/local-update-tool/releases/latest 1.1.0 switch/local-update-tool; python3 check-updates.py https://api.github.com/repos/AlexTech01/local-update-tool/releases/latest 1.1.0 switch/local-update-tool; sleep 5
+echo https://api.github.com/repos/Hinoaaaaaf212/SeedSwap/releases/latest 1.13.0 switch/seedswap; python3 check-updates.py https://api.github.com/repos/Hinoaaaaaf212/SeedSwap/releases/latest 1.13.0 switch/seedswap; sleep 5
+echo https://api.github.com/repos/onijuiku-rgb/NS2-FWFTP/releases/latest 1.2.0 switch/ns2-fwftp; python3 check-updates.py https://api.github.com/repos/onijuiku-rgb/NS2-FWFTP/releases/latest 1.2.0 switch/ns2-fwftp; sleep 5
+echo https://api.github.com/repos/ariankordi/MiiPortS2/releases/latest 0.2.0 switch/miiport; python3 check-updates.py https://api.github.com/repos/ariankordi/MiiPortS2/releases/latest 0.2.0 switch/miiport; sleep 5
+echo https://api.github.com/repos/xiangpenpendexiaoye/OunceCake-kaiHEN-full/releases/latest 0.2.17 switch/ouncecake; python3 check-updates.py https://api.github.com/repos/xiangpenpendexiaoye/OunceCake-kaiHEN-full/releases/latest 0.2.17 switch/ouncecake; sleep 5
+echo https://api.github.com/repos/theOcarinaGuy/hozon-switch2/releases/latest 0.2.4 switch/hozon; python3 check-updates.py https://api.github.com/repos/theOcarinaGuy/hozon-switch2/releases/latest 0.2.4 switch/hozon; sleep 5
+echo https://api.github.com/repos/thedavidweng/kaibench/releases/latest 0.1.0 switch/kaibench; python3 check-updates.py https://api.github.com/repos/thedavidweng/kaibench/releases/latest 0.1.0 switch/kaibench; sleep 5
+echo https://api.github.com/repos/mizuiroame/kaiphotos/releases/latest 1.1.0 switch/kaiphotos; python3 check-updates.py https://api.github.com/repos/mizuiroame/kaiphotos/releases/latest 1.1.0 switch/kaiphotos; sleep 5
+echo https://api.github.com/repos/mizuiroame/kaicanvas/releases/latest 1.1.0 switch/kaicanvas; python3 check-updates.py https://api.github.com/repos/mizuiroame/kaicanvas/releases/latest 1.1.0 switch/kaicanvas; sleep 5
+echo https://api.github.com/repos/mizuiroame/kaijam/releases/latest 1.1.0 switch/kaijam; python3 check-updates.py https://api.github.com/repos/mizuiroame/kaijam/releases/latest 1.1.0 switch/kaijam; sleep 5
+echo https://api.github.com/repos/mizuiroame/kaijisho/releases/latest 1.1.0 switch/kaijisho; python3 check-updates.py https://api.github.com/repos/mizuiroame/kaijisho/releases/latest 1.1.0 switch/kaijisho; sleep 5
+echo https://api.github.com/repos/shodowlo/firefox-ounce/releases/latest 0.1.0 switch/firefox-ounce; python3 check-updates.py https://api.github.com/repos/shodowlo/firefox-ounce/releases/latest 0.1.0 switch/firefox-ounce; sleep 5
+echo https://api.github.com/repos/ouncebrew/hpak/releases/latest 1.0.0 switch/hpak; python3 check-updates.py https://api.github.com/repos/ouncebrew/hpak/releases/latest 1.0.0 switch/hpak; sleep 5
+echo https://api.github.com/repos/ignotusbucius/kodi-ns2/releases/latest 0.3.0-rev39e switch/kodi; python3 check-updates.py https://api.github.com/repos/ignotusbucius/kodi-ns2/releases/latest 0.3.0-rev39e switch/kodi; sleep 5
+echo https://api.github.com/repos/NerdsMcGee/retroarch-s2/releases/latest switch2-v0.5.4 switch/retroarch; python3 check-updates.py https://api.github.com/repos/NerdsMcGee/retroarch-s2/releases/latest switch2-v0.5.4 switch/retroarch; sleep 5
+echo https://api.github.com/repos/Shinygati/Seedsow-Save-Updater/releases/latest 1.0.0 switch/seedsow-save-updater; python3 check-updates.py https://api.github.com/repos/Shinygati/Seedsow-Save-Updater/releases/latest 1.0.0 switch/seedsow-save-updater; sleep 5
+echo https://api.github.com/repos/0400c3f00006e000/ounce-avatar-tool/releases/latest 1.1.0 switch/ounce-avatar-tool; python3 check-updates.py https://api.github.com/repos/0400c3f00006e000/ounce-avatar-tool/releases/latest 1.1.0 switch/ounce-avatar-tool; sleep 5
+echo https://api.github.com/repos/Lucaspec72/MilkyTrackerNX2/releases/latest 1.0.0 switch/milkytrackernx2; python3 check-updates.py https://api.github.com/repos/Lucaspec72/MilkyTrackerNX2/releases/latest 1.0.0 switch/milkytrackernx2; sleep 5
+echo https://api.github.com/repos/pdapandapda/Kirikiroid2-NX2/releases/latest 1.0.3 switch/kirikiroid2-nx2; python3 check-updates.py https://api.github.com/repos/pdapandapda/Kirikiroid2-NX2/releases/latest 1.0.3 switch/kirikiroid2-nx2; sleep 5
+echo https://api.github.com/repos/Bryce4643/KaiCheat/releases/latest 0.6.1 switch/kaicheat-manager; python3 check-updates.py https://api.github.com/repos/Bryce4643/KaiCheat/releases/latest 0.6.1 switch/kaicheat-manager; sleep 5
+echo https://api.github.com/repos/ouncebrew/kaihen-updater/releases/latest 1.0.0 switch/kaihen-updater; python3 check-updates.py https://api.github.com/repos/ouncebrew/kaihen-updater/releases/latest 1.0.0 switch/kaihen-updater; sleep 5
+echo https://api.github.com/repos/MarioMasta64/Jinki-Save-Updater/releases/latest 1.0.0 switch/jinki-save-updater; python3 check-updates.py https://api.github.com/repos/MarioMasta64/Jinki-Save-Updater/releases/latest 1.0.0 switch/jinki-save-updater; sleep 5
+echo https://api.github.com/repos/Kupie/game-key-card-placeholder-installer/releases/latest 0.2a switch/game-key-card-placeholder-installer; python3 check-updates.py https://api.github.com/repos/Kupie/game-key-card-placeholder-installer/releases/latest 0.2a switch/game-key-card-placeholder-installer; sleep 5
+echo https://api.github.com/repos/Kupie/local-update-tool/releases/latest 1.2.1 switch/local-update-tool-gkc; python3 check-updates.py https://api.github.com/repos/Kupie/local-update-tool/releases/latest 1.2.1 switch/local-update-tool-gkc; sleep 5
+echo https://api.github.com/repos/SeanHeuc/Civ-Autoloader/releases/latest 1.7.0-beta switch/civ-autoloader; python3 check-updates.py https://api.github.com/repos/SeanHeuc/Civ-Autoloader/releases/latest 1.7.0-beta switch/civ-autoloader; sleep 5
+echo https://api.github.com/repos/Sank-kab/KaiVesper/releases/latest 0.7.2-beta switch/kaivesper; python3 check-updates.py https://api.github.com/repos/Sank-kab/KaiVesper/releases/latest 0.7.2-beta switch/kaivesper; sleep 5
+echo https://api.github.com/repos/Rodpad/SW2Tide/releases/latest 0.92 switch/sw2tide; python3 check-updates.py https://api.github.com/repos/Rodpad/SW2Tide/releases/latest 0.92 switch/sw2tide; sleep 5
+echo https://api.github.com/repos/mow20/pokopia-save-editor/releases/latest 0.9.0 switch/pokoedit; python3 check-updates.py https://api.github.com/repos/mow20/pokopia-save-editor/releases/latest 0.9.0 switch/pokoedit; sleep 5
+echo https://api.github.com/repos/Herbrax/Chiral-FTP/releases/latest 1.3 switch/chiral-ftp; python3 check-updates.py https://api.github.com/repos/Herbrax/Chiral-FTP/releases/latest 1.3 switch/chiral-ftp; sleep 5
+echo https://api.github.com/repos/SeanHeuc/ns2-lang-tool/releases/latest 1.1 switch/ns2-lang-tool; python3 check-updates.py https://api.github.com/repos/SeanHeuc/ns2-lang-tool/releases/latest 1.1 switch/ns2-lang-tool; sleep 5
+echo https://api.github.com/repos/Olmectron/nx2-flow/releases/latest 0.8.2 switch/nx2-flow; python3 check-updates.py https://api.github.com/repos/Olmectron/nx2-flow/releases/latest 0.8.2 switch/nx2-flow; sleep 5
+echo https://api.github.com/repos/Garnet0115/hen-switcher/releases/latest 0.1.3 switch/hen-switcher; python3 check-updates.py https://api.github.com/repos/Garnet0115/hen-switcher/releases/latest 0.1.3 switch/hen-switcher; sleep 5

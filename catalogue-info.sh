@@ -44,7 +44,6 @@ app_replacements["sdbench-nx2"]='sdbench'
 app_replacements["hozon-switch2"]='hozon'
 app_replacements["kodi-ns2"]='kodi'
 app_replacements["retroarch-s2"]='retroarch'
-app_replacements["kaicheat"]='kaicheat-manager'
 #
 #
 #
@@ -55,6 +54,11 @@ app_replacements["izps2-emulator"]='izps2'
 app_replacements["beatsaber-nsw"]='beatsaber'
 app_replacements["miiports2"]='miiport'
 app_replacements["ouncecake-kaihen-full"]='ouncecake'
+app_replacements["kaicheat"]='kaicheat-manager'
+app_replacements["ns2xpcsx-enhanced"]='ns2xpcsx'
+app_replacements["ns2xn64-enhanced"]='ns2xn64'
+app_replacements["pokopia-save-editor"]='pokoedit'
+app_replacements["romm2nx-switch2"]='romm2nx'
 
 version_replacements["yataidon"]='2026.11.21.203445'
 version_replacements["reset-launch-version"]='2026.11.21.212918'
@@ -167,18 +171,29 @@ info["hpak"]="hpak	 Souldbminer	Tools	A Horizon OS package manager with a clean 
 info["kodi"]='Kodi	 ignotusbucius	Media	Kodi 21.3 "Omega" as a native Switch 2 homebrew app, launched from hbmenu under kaiHEN. Hardware video decoding, 4K HDR10 and AV1, USB drives with hot-plug, Python add-ons and skins, docked and handheld. Note: Install is slow due to large amount of files.'
 info["retroarch"]='RetroArch	 NerdsMcGee	Emulators	RetroArch port for Nintendo Switch 2 (libounce). Note: Install is slow due to large amount of files.'
 info["seedsow-save-updater"]="Seedsow Save Injector	 Shinygati	Tools	A Switch 2 homebrew (NRO) that installs and updates the Seedsow Lullaby exploit save for the Artemis launcher. It writes the launcher files directly into an existing game save and pulls the latest Lua modules over the internet, so there's no copying files by hand."
-info["ounce-avatar-tool"]='Ounce Avatar Tool	 0400c3f00006e000	Tools	Simple tool to change the avatar of a profile on your Switch 2 to a JPG from your SD card. Place a 256x256 JPG in sdmc:/avatars. Launch the tool, select your image and then the profile you would like to apply the image to.'
+info["ounce-avatar-tool"]='Ounce Avatar Tool	 0400c3f00006e000	Tools	Simple tool to change the avatar of a profile on your Switch 2 to a JPG from your SD card. Place a 512x512 JPG in sdmc:/avatars. Launch the tool, select your image and then the profile you would like to apply the image to.'
 info["ns2xusbdirect"]='NS2xUSBDirect	 blueshockz47	Tools	Copy files between your computer and your Nintendo Switch 2 microSD Express card over USB. NS2xUSBDirect runs in kaiHEN and exposes the SD card as an SD-only MTP portable device. No Wi-Fi, FTP, or companion PC app is needed.'
 info["milkytrackernx2"]='MilkyTrackerNX2	 Lucaspec72	Tools	Unofficial Nintendo Switch 2 port of MilkyTrackerNX, the Switch port of MilkyTracker. Ported by Lucaspec72 on top of the original MilkyTracker by Peter "pailes" Barth and the MilkyTracker contributors, and the original Switch port by p-sam (retronx-team/MilkyTrackerNX).'
 info["kirikiroid2-nx2"]='Kirikiroid2-NX	 pdapandapda	Media	Kirikiroid2 for Nintendo Switch - the first port of Kirikiroid2 (KiriKiri2/krkr visual novel player) to Switch homebrew.'
 info["kaicheat-manager"]='KaiCheat	 pdapandapda	Tools	Atmosphère-format cheats for Switch 1 games on a Switch 2 running kaiHEN, with an in-game menu to turn them on and off, and button-combo hotkeys. KaiCheat Manager, an hbmenu app, installs KaiCheat and cheat files for your games and downloads cheats for them.'
 info["kaihen-updater"]='KaiHEN Updater	 Malev0	Tools	Updates or reloads kaiHEN on Switch 2 without restarting the console. Requires Kaihen with hot reload support [Supported since ~the start of december 2026].'
 info["jinki-save-updater"]="Jinki Save Injector	 Shinygati/MarioMasta64	Tools	A Switch 2 homebrew (NRO) that installs and updates the Jinki Resurrection exploit save for the Artemis launcher. It writes the launcher files directly into an existing game save and pulls the latest Lua modules over the internet, so there's no copying files by hand."
-info["game-key-card-placeholder-installer"]="Game-Key Card Placeholder Installer	 Kupie	Tools	Registers an inserted game-key card's real Application key as a HOME menu placeholder so a cart-aware Local Update Tool can receive its update. The blank icon is expected; no base-game content is installed. Tested with Pokopia."
-info["local-update-tool-gkc"]='Local Update Tool (GKC Support Fork)	 Kupie	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.'
+info["game-key-card-placeholder-installer"]="Game-Key Card Placeholder Installer	 Kupie	Tools	Registers an inserted game-key card's real Application key as a HOME menu placeholder so a cart-aware Local Update Tool can receive its update. The blank icon is expected; no base-game content is installed. Tested with Pokopia. This fork supports Game-Key Cards and Multi-Title Cards."
+info["local-update-tool-gkc"]='Local Update Tool (GKC Support Fork)	 Kupie	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected. This fork supports Game-Key Cards and Multi-Title Cards.'
 info["civ-autoloader"]='Civ-Autoloader	 SeanHeuc	Tools	Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN.'
 info["kaivesper"]='KaiVesper	 Sank-kab	Tools	Native Switch 2 hbmenu app (kaivesper.nro) for patched kaiHEN - zero-reboot Hot-Swap, Console Host scanner, Save Isolation & Switch 1/2 ExeFS/RomFS.'
 info["sw2tide"]='SW2Tide	 Rodpad	Media	A native unofficial TIDAL music player for Nintendo Switch 2 homebrew. No browser and no Widevine. Sign in with a QR code and stream lossless FLAC with your Tidal account.'
+info["ns2xpcsx"]='NS2xPCSX-Enhanced	 blueshockz47	Emulators	A PlayStation (PS1) emulator for Nintendo Switch 2, powered by PCSX ReARMed. Designed for a clean, controller-friendly experience with local and NAS game libraries.'
+info["ns2xsnes9x"]='NS2xSNES9x	 blueshockz47	Emulators	A Super Nintendo emulator for Nintendo Switch 2, powered by Snes9x. Runs from hbmenu under kaiHEN.'
+info["ns2xn64"]='NS2xN64-Enhanced	 blueshockz47	Emulators	NS2xN64-Enhanced combines two Nintendo 64 emulator cores in one native Switch 2 homebrew app, featuring a GBX-style Liquid Glass game library, configurable graphics and audio, offline cheats, save states and local network storage support.'
+info["pokoedit"]='PokoEdit	 mow20	Tools	PokoEdit is a native save editor for Pokémon Pokopia on Nintendo Switch 2. It runs as an NRO from hbmenu (libnx/libounce + SDL2) and edits the save directly on the microSD card. It is inspired by PokoHex and PKForge.'
+info["ns2xzilla"]='NS2xZilla	 blueshockz47	Tools	NS2xZilla is an independent evolution of OunceShell, designed for convenient SD card management directly on your Switch 2 and reliable local file transfers from a computer or phone. It combines a touch-friendly interface, flexible screen orientation and an integrated FTP server, USBDirect and SMB network storage access in one homebrew application.'
+info["chiral-ftp"]='Chiral-FTP	 Herbrax	Tools	File manager & FTP Toolbox for Android, Windows, MacOS, Linux and Jailbroken PS5s & Nintendo Switch & Switch 2.'
+info["ns2-lang-tool"]='NS2 Language Tool	 SeanHeuc	Tools	Switch 2 system language and region tool. After changing the language, most system UI will not be applied. But new games and system applets will use the new language. On JP-only consoles a restart resets the system language to Japanese while the region stays.'
+info["romm2nx"]='romM2NX	porkchopkilla	Tools	A native RomM client for the jailbroken Nintendo Switch 2 (kaiHEN / Ounce homebrew). Browse your self-hosted RomM library on the console, download games straight to the SD card, and hand them off to your emulators from one place.'
+info["nx2-flow"]="NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that runs Switch 2 games straight from NUP files (homebrew, experimental). Requires SeanHuac's version of Kaihen. You can use hen-switcher to download SeanHeuc's Kaihen."
+info["hen-switcher"]='hen-switcher	Garnet0115	Tools	Switch between kaiHEN / okaihen / nx2-flow modified HEN profiles on Switch 2 — on-console, with snapshot, hash verification & rollback. Plugin manager included. JA/EN UI. Seems to be broken(?).'
+info["nx2pc"]='NX2PC	EreCore	Tools	NX2PC is a homebrew application. It runs a complete Linux® environment on the console itself, with a desktop, a web browser, a terminal and a package manager. Nothing is streamed, the system software stays as it is, and the microSD card needs no extra partition. BIG DOWNLOAD ~1.5GB.'
 
 # Make Sure Entries Are 3 Or Less Rows Where Possible
 
@@ -227,7 +242,7 @@ repository="${github%\/releases*}" #before
 end="${github//${repository}\/releases\/download\//}"
 echo "end: ${end}"
 version="${end%\/*}" #before
-version="${version//v/}"
+if [[ "${version:0:1}" == "v" ]]; then version="${version:1}"; fi
 if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 forceupdate=0; if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 filename="${end#*\/}" #after
@@ -344,6 +359,7 @@ if [[ -f "${bytes}" ]]; then echo "error"; exit; fi
 if [[ -f "${sha256sum}" ]]; then echo "error"; exit; fi
 if [[ -f "${file}" ]]; then echo "error"; exit; fi
 if [[ -f "${github}" ]]; then echo "error"; exit; fi
+if [[ -f "${information}" ]]; then echo "error"; exit; fi
 
 echo
 #printf "my version:
@@ -472,3 +488,5 @@ i dont have a good way to automate izdata/iza icon stuff yet"
 # add a way to automatically update the entry order by search replacing a line via its name so basically it would go through the servers file first, locate all the github lines, and then add to the file my list *only* if it doesnt exist after the fact
 
 rm catalog-v4.tsv; wget "https://raw.githubusercontent.com/dadadush/switch2-homebrew-catalog/refs/heads/main/catalog/catalog-v4.tsv"
+
+./donotupload.sh
