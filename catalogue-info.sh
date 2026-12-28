@@ -417,7 +417,7 @@ printf "
 github	${github}" >> ./github/catalog/catalog.tsv
 fi
 
-echo echo "https://api.github.com/repos/${originaldev}/${originalname}/releases/latest" "${originalversion}" "${path}"\; python3 check-updates.py "https://api.github.com/repos/${originaldev}/${originalname}/releases/latest" "${originalversion}" "${path}"\; sleep 5 >> check-updates.sh
+echo echo "https://api.github.com/repos/${originaldev}/${originalname}/releases/latest" "${originalversion}" "${path}"\; python3 check-updates.py "https://api.github.com/repos/${originaldev}/${originalname}/releases/latest" "${originalversion}" "${path}"\; sleep 3 >> check-updates.sh
 # python3 check-updates.py "https://api.github.com/repos/${dev}/${name}/releases/latest" "${version}" "${path}"
 
 #echo
