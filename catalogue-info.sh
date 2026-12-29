@@ -59,9 +59,11 @@ app_replacements["ns2xpcsx-enhanced"]='ns2xpcsx'
 app_replacements["ns2xn64-enhanced"]='ns2xn64'
 app_replacements["pokopia-save-editor"]='pokoedit'
 app_replacements["romm2nx-switch2"]='romm2nx'
+app_replacements["localsend-nx"]='localsend'
+app_replacements["steamgrator-switch"]='steamgrator'
 
-version_replacements["yataidon"]='2026.11.21.203445'
-version_replacements["reset-launch-version"]='2026.11.21.212918'
+#version_replacements["yataidon"]='2026.11.21.203445'
+#version_replacements["reset-launch-version"]='2026.11.21.212918'
 
 info["vacootube"]='VacooTube	IZMYSH	Media	Watch YouTube on Switch 2 with a TV-style interface. Requires VacooTube on a Linux PC and an active IZ2S connection.'
 info["blitbun"]='BlitBun	IZMYSH	Tools	Stream PC video and audio to Switch 2. Requires BlitBun on a Linux PC and an active IZ2S connection.'
@@ -195,6 +197,20 @@ info["nx2-flow"]="NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that 
 info["hen-switcher"]='hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.'
 info["nx2pc"]='NX2PC	EreCore	Tools	NX2PC is a homebrew application. It runs a complete Linux® environment on the console itself, with a desktop, a web browser, a terminal and a package manager. Nothing is streamed, the system software stays as it is, and the microSD card needs no extra partition. BIG DOWNLOAD ~1.5GB.'
 info["ouncetube"]="OunceTube	nyathea	Media	A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt 25 LTS (libcobalt.so, Evergreen arm64) as homebrew, with a loader and a Starboard 15 port. Not made or endorsed by Google or Nintendo."
+info["localsend"]='LocalSend	JohnUzoka	Tools	A native Switch homebrew app that speaks the LocalSend protocol v2.2, so a Switch can swap files and text messages with the LocalSend apps on phones and computers.'
+info["lunanx"]='LunaNX	kazar-root	Tools	Play your Amazon Luna library directly on a homebrew-enabled Nintendo Switch and Switch 2, with no PC streaming host required. Browse your games, sign in with an Amazon code and start playing with Joy-Con, a Pro Controller or the console in handheld mode.'
+info["parsec-direct"]='Parsec Direct	acronmd	Tools	Stream from a PC running Parsec directly to Nintendo Switch 2. Browse your computers and friends’ available computers, sign in with 2FA, and play with controller input or Joy-Con 2 mouse mode. Includes hardware H.264 playback, stereo audio, fit and integer scaling, and adjustable fixed or adaptive bitrate.'
+info["vanilla-nx2"]='Vanilla-NX2	JULEKYO	Tools	Use your Nintendo Switch 2 as a Wii U GamePad. Vanilla-NX2 is an unofficial port of Vanilla with Cemu and experimental Wii U LAN support.'
+info["flashnx2"]='FlashNX2	Lucaspec72	Tools	Homebrew Flash player for Nintendo Switch 2. Play your .swf games from the SD card. Powered by Ruffle.'
+info["allthatiskepttherenx2"]='All That Is Kept There	CriticalThinkingHorizon	Tools	A strictly read-only Switch 2 telemetry, crash report, play history, news/BCAT, and factory calibration inspector, dumper, and PC visualizer. Read-Only by Design: It never writes, deletes, clears, or modifies anything.'
+info["winampnx2"]='WinampNX2	amariscalc	Media	A classic Winamp-style local music player for Nintendo Switch 2 with lossless decoding and SD card playback.'
+info["ouncefin"]='Switchfin	souldbminerr	Media	Switchfin is third-party PC player for Jellyfin that provides a native user interface to browse and play movies and series.'
+info["nx2-stremio"]='Stremio for Switch 2	capibawa	Media	The official Stremio app for Android TV, running natively on a Switch 2 with kaiHEN. This is an unofficial port, not made or supported by Stremio.'
+info["ouncetv"]='OunceTV	JMUtechnologies	Media	OunceTV is for people with large IPTV libraries. Browse live groups, check the programme guide, pick up a series and see when an import hits a limit. Bring your own M3U playlist or Xtream account. No channels, subscriptions or account details are included.'
+info["romm2nx"]='romM2NX	porkchopkilla	Tools	Browse your self-hosted RomM library on the console, download games straight to the SD card, hand them off to your emulators, and keep your saves in sync with your server, all from one place.'
+info["sw2-nro-forwarder"]='SW2 NRO Forwarder	ImDella	Tools	Build and verify unencrypted Switch 2 (04...) custom .nsp forwarders for any .nro homebrew app directly on your console. Requires: kaiHEN 20261201.1+, SeedSwap v1.5.0+, sd:/switch/prod.keys, At least one installed Switch 2 (04...) game or demo added as a donor host in SeedSwap.'
+info["steamgrator"]='Steamgrator-Switch	marcussacana	Tools	A Steam client for Nintendo Switch 2 with homebrew: QR code sign-in, library, game downloads, achievements and cloud saves.'
+info["ouncecontrol"]='OunceControl	rushinzz	Tools	Use PlayStation, Xbox, Steam, Stadia, 8BitDo, and other USB or Bluetooth controllers on Nintendo Switch 2 running the latest kaiHEN release. Connect up to 4 controllers at once (mix and match wired USB, 2.4 GHz dongles, and Bluetooth) with motion controls, button remapping, per-controller profiles.'
 
 # Make Sure Entries Are 3 Or Less Rows Where Possible
 
@@ -226,6 +242,7 @@ if [[ "${github:0:1}" == "$" ]]; then
 	github="${izdataurl}"
 	echo "${izdatagithub}"
 fi
+zipcheck=0
 if [[ "${github:0:1}" == "!" ]]; then
 	echo "zip"
 	echo "${github}"
@@ -235,6 +252,7 @@ if [[ "${github:0:1}" == "!" ]]; then
 	zippath="${github#*@}" #after
 	echo "zippath: ${zippath}"
 	github="${zipurl}"
+	zipcheck=1
 fi
 echo "github: ${github}"
 dev="${repobase%\/*}" #before
@@ -248,13 +266,25 @@ if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 forceupdate=0; if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 filename="${end#*\/}" #after
 forcefile=0
-if [[ "${filename}" == *'%'* ]]; then
-	forcefile=1
-	v4file="${filename#*\%}" #after
-	filename="${filename%\%*}" #before
-	github="${github%\%*}" #before
+echo
+if [[ "${zipcheck}" == "1" ]]; then
+	if [[ "${zippath}" == *'%'* ]]; then
+		forcefile=1
+		v4file="${zippath#*\%}" #after
+		filename="${zippath%\%*}" #before
+		github="${github%\%*}" #before
+	else
+		v4file="launcher.${zippath: -3}"
+	fi
 else
-	v4file="launcher.${filename: -3}"
+	if [[ "${filename}" == *'%'* ]]; then
+		forcefile=1
+		v4file="${filename#*\%}" #after
+		filename="${filename%\%*}" #before
+		github="${github%\%*}" #before
+	else
+		v4file="launcher.${filename: -3}"
+	fi
 fi
 echo "filename: ${filename}"
 echo "version: ${version}"
@@ -295,7 +325,9 @@ if [[ "${extension}" == "zip" ]]; then
 echo .
 echo .
 echo ${name}
+echo ${filename}
 echo ${zippath}
+echo ${v4file}
 echo .
 echo .
 	destination="${path}/${name,,}.${extension}"
@@ -379,6 +411,16 @@ repository	${repository}
 file	${bytes}	${sha256sum}	${file}
 github	${github}"
 
+usev4=1 # all entries should be put in v4
+usev3=0
+usev2=0
+usev1=0
+if [[ "${name,,}" == "iz2s-cheese" ]]; then
+	usev3=1;
+	if [[ "${extension}" == "iza" ]]; then usev2=1; fi
+fi
+
+if [[ "${usev4}" == "1" ]]; then
 if [[ "${extension}" == "zip" ]]; then
 printf "
 app	${name,,}	nro-zip	${version}	${information}
@@ -399,14 +441,22 @@ if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-v4.tsv; fi
 printf "
 github	${github}" >> ./github/catalog/catalog-v4.tsv
+fi
+
+if [[ "${name,,}" == "iz2s-cheese" ]]; then information="Update Now	IZMYSH	Tools	A New Version Of IZ2S Cheese Is Available. Update Now To Use The New Catalogue."; fi
+
+if [[ "${usev3}" == "1" ]]; then
 printf "
-app	${name,,}	REPLACE	${version}	${information}
+app	${name,,}	${version}	${information}
 repository	${repository}
 file	${bytes}	${sha256sum}	${file}" >> ./github/catalog/catalog-new.tsv
 if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-new.tsv; fi
 printf "
 github	${github}" >> ./github/catalog/catalog-new.tsv
+fi
+
+if [[ "${usev2}" == "1" ]]; then
 printf "
 app	${name,,}	${extension}	${version}	${information}
 repository	${repository}
@@ -415,6 +465,11 @@ if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog.tsv; fi
 printf "
 github	${github}" >> ./github/catalog/catalog.tsv
+fi
+fi
+
+if [[ "${usev2}" == "1" ]]; then
+echo "not implemented yet"
 fi
 
 echo echo "https://api.github.com/repos/${originaldev}/${originalname}/releases/latest" "${originalversion}" "${path}"\; python3 check-updates.py "https://api.github.com/repos/${originaldev}/${originalname}/releases/latest" "${originalversion}" "${path}"\; sleep 3 >> check-updates.sh
