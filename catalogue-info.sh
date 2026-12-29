@@ -211,6 +211,7 @@ info["romm2nx"]='romM2NX	porkchopkilla	Tools	Browse your self-hosted RomM librar
 info["sw2-nro-forwarder"]='SW2 NRO Forwarder	ImDella	Tools	Build and verify unencrypted Switch 2 (04...) custom .nsp forwarders for any .nro homebrew app directly on your console. Requires: kaiHEN 20261201.1+, SeedSwap v1.5.0+, sd:/switch/prod.keys, At least one installed Switch 2 (04...) game or demo added as a donor host in SeedSwap.'
 info["steamgrator"]='Steamgrator-Switch	marcussacana	Tools	A Steam client for Nintendo Switch 2 with homebrew: QR code sign-in, library, game downloads, achievements and cloud saves.'
 info["ouncecontrol"]='OunceControl	rushinzz	Tools	Use PlayStation, Xbox, Steam, Stadia, 8BitDo, and other USB or Bluetooth controllers on Nintendo Switch 2 running the latest kaiHEN release. Connect up to 4 controllers at once (mix and match wired USB, 2.4 GHz dongles, and Bluetooth) with motion controls, button remapping, per-controller profiles.'
+info["kaidumpz"]='KaiDumpZ	rushinz	Tools	Fork of KaiDump that contains many bug fixes and also fixes dumping things like Switch 2 Edition games.'
 
 # Make Sure Entries Are 3 Or Less Rows Where Possible
 
@@ -255,12 +256,19 @@ if [[ "${github:0:1}" == "!" ]]; then
 	zipcheck=1
 fi
 echo "github: ${github}"
-dev="${repobase%\/*}" #before
-name="${repobase#*\/}" #after
+if [[ "${github}" == *"github.com"* ]]; then domain="github"; fi
+if [[ "${github}" == *"gitlab.com"* ]]; then domain="gitlab"; fi
+
 repository="${github%\/releases*}" #before
+repository="${repository%\/-\/releases*}" #before # gitlab support
+repository="${repository%\/-*}" #before # gitlab support
+echo "${repository}"
 end="${github//${repository}\/releases\/download\//}"
+end="${end//${repository}\/-\/releases\//}" # gitlab support
 echo "end: ${end}"
+echo "${end}"
 version="${end%\/*}" #before
+version="${version%\/*}" #before
 if [[ "${version:0:1}" == "v" ]]; then version="${version:1}"; fi
 if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 forceupdate=0; if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
@@ -289,6 +297,7 @@ fi
 echo "filename: ${filename}"
 echo "version: ${version}"
 repobase="${repository//https:\/\/github.com\//}"
+repobase="${repobase//https:\/\/gitlab.com\//}"
 echo "repobase: ${repobase}"
 dev="${repobase%\/*}" #before
 name="${repobase#*\/}" #after
@@ -440,7 +449,7 @@ file	${bytes}	${sha256sum}	${v4file}" >> ./github/catalog/catalog-v4.tsv
 if [[ "${izdataincluded}" == "1" ]]; then printf "
 file	${izdatabytes}	${izdatasha256sum}	${izdatapath}" >> ./github/catalog/catalog-v4.tsv; fi
 printf "
-github	${github}" >> ./github/catalog/catalog-v4.tsv
+${domain}	${github}" >> ./github/catalog/catalog-v4.tsv
 fi
 
 if [[ "${name,,}" == "iz2s-cheese" ]]; then information="Update Now	IZMYSH	Tools	A New Version Of IZ2S Cheese Is Available. Update Now To Use The New Catalogue."; fi
@@ -521,6 +530,15 @@ printf "
 " >> ./github/catalog/catalog.tsv # will fail without ending newline
 echo
 printf '%s' "${counter_hex}" | xxd -r -p | dd of="./github/catalog/artwork.bin" bs=1 seek="7" conv=notrunc # increment counter
+
+
+
+upload=1
+
+
+
+if [[ "${upload}" == "1" ]]; then
+
 mv ./github/catalog/artwork.bin artwork.bin.mine
 wget "https://github.com/dadadush/switch2-homebrew-catalog/raw/refs/heads/main/catalog/artwork.bin"
 mv artwork.bin ./github/catalog/artwork.bin
@@ -546,7 +564,6 @@ if [[ ${push} == 1 ]]; then
 	git push origin main
 	popd
 fi
-
 printf "
 i dont have a good way to automate izdata/iza icon stuff yet"
 
@@ -555,3 +572,5 @@ i dont have a good way to automate izdata/iza icon stuff yet"
 rm catalog-v4.tsv; wget "https://raw.githubusercontent.com/dadadush/switch2-homebrew-catalog/refs/heads/main/catalog/catalog-v4.tsv"
 
 ./donotupload.sh
+
+fi
