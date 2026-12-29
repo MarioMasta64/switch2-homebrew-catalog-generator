@@ -253,6 +253,9 @@ if [[ "${github:0:1}" == "!" ]]; then
 	zippath="${github#*@}" #after
 	echo "zippath: ${zippath}"
 	github="${zipurl}"
+	zipurl="${zipurl%\%*}" #before
+	zippathoriginal="${zippath}"
+	zippath="${zippath%\%*}" #before
 	zipcheck=1
 fi
 echo "github: ${github}"
@@ -273,23 +276,27 @@ if [[ "${version:0:1}" == "v" ]]; then version="${version:1}"; fi
 if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 forceupdate=0; if [[ "${version}" == "latest" ]]; then forceupdate=1; fi
 filename="${end#*\/}" #after
+filenameoriginal="${filename}"
+filename="${filename%\%*}" #before
+github="${github%\%*}" #before
 forcefile=0
+	echo
+	echo
+	echo "${zippath}"
+	echo
+	echo
 echo
 if [[ "${zipcheck}" == "1" ]]; then
-	if [[ "${zippath}" == *'%'* ]]; then
+	if [[ "${zippathoriginal}" == *'%'* ]]; then
 		forcefile=1
-		v4file="${zippath#*\%}" #after
-		filename="${zippath%\%*}" #before
-		github="${github%\%*}" #before
+		v4file="${zippathoriginal#*\%}" #after
 	else
 		v4file="launcher.${zippath: -3}"
 	fi
 else
-	if [[ "${filename}" == *'%'* ]]; then
+	if [[ "${filenameoriginal}" == *'%'* ]]; then
 		forcefile=1
-		v4file="${filename#*\%}" #after
-		filename="${filename%\%*}" #before
-		github="${github%\%*}" #before
+		v4file="${filenameoriginal#*\%}" #after
 	else
 		v4file="launcher.${filename: -3}"
 	fi
